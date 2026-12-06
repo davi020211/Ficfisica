@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movimento uniformemente variado (MUV)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Início</a></li>
+                    <li class="breadcrumb-item">Mecânica</li>
+                    <li class="breadcrumb-item active">Movimento uniformemente variado (MUV)</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Movimento uniformemente variado (MUV)
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Características do MUV</h3>
+                <p class="text-break">No <strong>movimento uniformemente variado (MUV)</strong>, a <strong>aceleração escalar é constante e diferente de zero</strong>. Isso significa que a velocidade varia de quantidades iguais em intervalos de tempo iguais. Uma aceleração de 2 m/s<sup>2</sup>, por exemplo, indica que a velocidade aumenta 2 m/s a cada segundo.</p>
+<p class="text-break">O movimento é <strong>acelerado</strong> quando o módulo da velocidade aumenta (v e a com o mesmo sinal) e <strong>retardado</strong> quando o módulo diminui (v e a com sinais opostos). Um carro arrancando no sinal verde e outro freando antes de uma lombada são exemplos aproximados de MUV.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Função horária da velocidade</h3>
+                <p class="text-break">Como a aceleração é constante, a = Δv / Δt. Isolando a velocidade, chegamos a:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">v = v<sub>0</sub> + a · t</div>
+<ul>
+<li>v: velocidade no instante t (m/s)</li>
+<li>v<sub>0</sub>: velocidade inicial (m/s)</li>
+<li>a: aceleração escalar (m/s<sup>2</sup>)</li>
+<li>t: instante de tempo (s)</li>
+</ul>
+<p class="text-break">É uma função do 1º grau: o gráfico v × t é uma reta inclinada cuja inclinação vale a aceleração. O instante em que v = 0 marca a <strong>inversão do sentido</strong> do movimento, quando ela ocorre.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Função horária da posição</h3>
+                <p class="text-break">A posição no MUV é dada por uma função do 2º grau no tempo:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">s = s<sub>0</sub> + v<sub>0</sub> · t + (a · t<sup>2</sup>) / 2</div>
+<ul>
+<li>s: posição no instante t (m)</li>
+<li>s<sub>0</sub>: posição inicial (m)</li>
+<li>v<sub>0</sub>: velocidade inicial (m/s)</li>
+<li>a: aceleração (m/s<sup>2</sup>)</li>
+</ul>
+<p class="text-break">O gráfico s × t é um arco de <strong>parábola</strong>: concavidade para cima se a &gt; 0 e para baixo se a &lt; 0. O vértice da parábola corresponde ao instante em que a velocidade se anula.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Equação de Torricelli</h3>
+                <p class="text-break">Quando o problema não informa o tempo e não pede o tempo, a ferramenta ideal é a <strong>equação de Torricelli</strong>, obtida eliminando t das duas funções horárias:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">v<sup>2</sup> = v<sub>0</sub><sup>2</sup> + 2 · a · Δs</div>
+<ul>
+<li>v: velocidade final (m/s)</li>
+<li>v<sub>0</sub>: velocidade inicial (m/s)</li>
+<li>a: aceleração (m/s<sup>2</sup>)</li>
+<li>Δs: deslocamento (m)</li>
+</ul>
+<p class="text-break">Ela é muito usada em questões de frenagem e de distância de segurança no trânsito.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Velocidade média e gráficos</h3>
+                <p class="text-break">Exclusivamente no MUV, a velocidade média em um intervalo é a média aritmética das velocidades inicial e final:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">v<sub>m</sub> = (v<sub>0</sub> + v) / 2</div>
+<p class="text-break">Resumo dos gráficos do MUV:</p>
+<ul>
+<li><strong>a × t</strong>: reta horizontal; a área sob ela é numericamente igual a Δv.</li>
+<li><strong>v × t</strong>: reta inclinada; a inclinação é a aceleração e a área sob ela é numericamente igual a Δs.</li>
+<li><strong>s × t</strong>: parábola.</li>
+</ul>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplos resolvidos</h3>
+                <div class="alert alert-info"><strong>Exemplo 1:</strong> Um carro parte do repouso com aceleração constante de 2 m/s<sup>2</sup>. Qual sua velocidade e quanto ele percorre após 5 s?<br><strong>Resolução:</strong> v = 0 + 2 · 5 = 10 m/s. Δs = 0 · 5 + (2 · 5<sup>2</sup>) / 2 = 25 m.</div>
+<div class="alert alert-info"><strong>Exemplo 2:</strong> Um motorista a 72 km/h freia uniformemente e para após percorrer 40 m. Qual o módulo da desaceleração?<br><strong>Resolução:</strong> 72 km/h = 20 m/s. Por Torricelli: 0<sup>2</sup> = 20<sup>2</sup> + 2 · a · 40 ⇒ 0 = 400 + 80a ⇒ a = −5 m/s<sup>2</sup>. O módulo da desaceleração é 5 m/s<sup>2</sup>.</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="movimento-uniforme.html" class="btn btn-outline-secondary">&larr; Movimento uniforme (MU)</a>
+                <a href="queda-livre-e-lancamento-vertical.html" class="btn btn-outline-secondary">Queda livre e lançamento vertical &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

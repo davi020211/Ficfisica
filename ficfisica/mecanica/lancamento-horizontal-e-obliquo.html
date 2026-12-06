@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lançamento horizontal e oblíquo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Mecânica</li>
+                    <li class="breadcrumb-item active">Lançamento horizontal e oblíquo</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Lançamento horizontal e oblíquo
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Princípio da independência dos movimentos</h3>
+                <p class="text-break">Os lançamentos horizontal e oblíquo são movimentos em duas dimensões, com trajetória <strong>parabólica</strong> (desprezando a resistência do ar). Para estudá-los, usamos o <strong>princípio da independência dos movimentos</strong>, proposto por Galileu: o movimento pode ser decomposto em dois movimentos simultâneos e independentes.</p>
+<ul>
+<li><strong>Na horizontal (eixo x)</strong>: não há aceleração, logo o movimento é <strong>uniforme</strong> (MU).</li>
+<li><strong>Na vertical (eixo y)</strong>: atua a gravidade, logo o movimento é <strong>uniformemente variado</strong> (MUV), com aceleração g.</li>
+</ul>
+<p class="text-break">O tempo é o elo entre os dois eixos: é o mesmo para ambos. Nos exemplos usaremos g = 10 m/s<sup>2</sup>.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Lançamento horizontal</h3>
+                <p class="text-break">No <strong>lançamento horizontal</strong>, o corpo é lançado de uma altura H com velocidade inicial v<sub>0</sub> apenas horizontal. Na vertical, ele se comporta exatamente como em uma queda livre:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">x = v<sub>0</sub> · t &nbsp;&nbsp;&nbsp; y = (g · t<sup>2</sup>) / 2 &nbsp;&nbsp;&nbsp; v<sub>y</sub> = g · t</div>
+<ul>
+<li>x: deslocamento horizontal (m)</li>
+<li>y: altura caída (m)</li>
+<li>v<sub>y</sub>: componente vertical da velocidade (m/s)</li>
+</ul>
+<p class="text-break">O tempo de queda depende apenas da altura: t = √(2H / g). Por isso, uma bola lançada horizontalmente e outra simplesmente abandonada da mesma altura chegam ao chão <strong>ao mesmo tempo</strong>. O <strong>alcance</strong> é A = v<sub>0</sub> · t.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Lançamento oblíquo</h3>
+                <p class="text-break">No <strong>lançamento oblíquo</strong>, o corpo parte com velocidade v<sub>0</sub> formando um ângulo θ com a horizontal. Primeiro decompomos a velocidade inicial:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">v<sub>0x</sub> = v<sub>0</sub> · cos θ &nbsp;&nbsp;&nbsp; v<sub>0y</sub> = v<sub>0</sub> · sen θ</div>
+<p class="text-break">A componente horizontal v<sub>0x</sub> permanece constante. A componente vertical diminui na subida, anula-se no ponto mais alto e cresce na descida. No ponto mais alto, a velocidade do corpo <strong>não é zero</strong>: ela vale v<sub>0x</sub>.</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">t<sub>subida</sub> = v<sub>0y</sub> / g &nbsp;&nbsp;&nbsp; H<sub>máx</sub> = v<sub>0y</sub><sup>2</sup> / (2g)</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Alcance horizontal</h3>
+                <p class="text-break">Quando o corpo é lançado e cai no mesmo nível, o tempo total de voo é o dobro do tempo de subida, e o <strong>alcance</strong> é A = v<sub>0x</sub> · t<sub>total</sub>. Combinando as expressões, obtemos:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">A = (v<sub>0</sub><sup>2</sup> · sen 2θ) / g</div>
+<ul>
+<li>A: alcance horizontal (m)</li>
+<li>v<sub>0</sub>: velocidade de lançamento (m/s)</li>
+<li>θ: ângulo de lançamento com a horizontal</li>
+<li>g: aceleração da gravidade (m/s<sup>2</sup>)</li>
+</ul>
+<p class="text-break">O alcance é máximo para θ = 45°, pois sen 90° = 1. Ângulos complementares, como 30° e 60°, produzem o <strong>mesmo alcance</strong>, mas alturas máximas e tempos de voo diferentes.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplos resolvidos</h3>
+                <div class="alert alert-info"><strong>Exemplo 1:</strong> Uma bolinha rola sobre uma mesa de 0,80 m de altura e sai pela borda com velocidade horizontal de 3 m/s. Com g = 10 m/s<sup>2</sup>, a que distância da mesa ela toca o chão?<br><strong>Resolução:</strong> Tempo de queda: 0,80 = 5t<sup>2</sup> ⇒ t<sup>2</sup> = 0,16 ⇒ t = 0,4 s. Alcance: A = 3 · 0,4 = 1,2 m.</div>
+<div class="alert alert-info"><strong>Exemplo 2:</strong> Uma bola é chutada do chão com velocidade de 20 m/s, formando 30° com a horizontal. Use g = 10 m/s<sup>2</sup>, sen 30° = 0,5 e cos 30° ≈ 0,87. Determine a altura máxima e o alcance.<br><strong>Resolução:</strong> v<sub>0y</sub> = 20 · 0,5 = 10 m/s e v<sub>0x</sub> = 20 · 0,87 = 17,4 m/s. Tempo de subida: 10 / 10 = 1 s; tempo total: 2 s. Altura máxima: H = 10<sup>2</sup> / 20 = 5 m. Alcance: A = 17,4 · 2 = 34,8 m (o valor exato é 20√3 ≈ 34,6 m).</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="queda-livre-e-lancamento-vertical.html" class="btn btn-outline-secondary">&larr; Queda livre e lançamento vertical</a>
+                <a href="movimento-circular.html" class="btn btn-outline-secondary">Movimento circular &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

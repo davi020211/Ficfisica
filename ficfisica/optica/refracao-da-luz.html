@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refração da luz</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+           <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item active" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Óptica</li>
+                    <li class="breadcrumb-item active">Refração da luz</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Refração da luz
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Conceito e índice de refração</h3>
+                <p class="text-break">A <strong>refração</strong> é a passagem da luz de um meio para outro com <strong>mudança de velocidade</strong>. Se a incidência for oblíqua, a luz também muda de direção; se for perpendicular à superfície, ela passa sem desviar, mas ainda assim refrata.</p>
+<p class="text-break">O <strong>índice de refração absoluto</strong> de um meio compara a velocidade da luz no vácuo com a velocidade no meio:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">n = c / v</div>
+<ul>
+<li><strong>n</strong>: índice de refração (adimensional, sempre n ≥ 1).</li>
+<li><strong>c</strong>: velocidade da luz no vácuo (≈ 3,0 × 10<sup>8</sup> m/s).</li>
+<li><strong>v</strong>: velocidade da luz no meio (m/s).</li>
+</ul>
+<p class="text-break">Valores típicos: ar ≈ 1,00; água ≈ 1,33; vidro ≈ 1,5; diamante ≈ 2,42. Quanto maior o índice, mais <strong>refringente</strong> é o meio e menor a velocidade da luz nele. Na refração, a <strong>frequência não muda</strong>; mudam a velocidade e o comprimento de onda.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Lei de Snell-Descartes</h3>
+                <p class="text-break">A relação entre os ângulos de incidência (θ<sub>1</sub>) e de refração (θ<sub>2</sub>), ambos medidos em relação à normal, é dada por:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">n<sub>1</sub> · sen θ<sub>1</sub> = n<sub>2</sub> · sen θ<sub>2</sub></div>
+<ul>
+<li><strong>n<sub>1</sub>, n<sub>2</sub></strong>: índices de refração dos meios de incidência e de refração.</li>
+<li><strong>θ<sub>1</sub>, θ<sub>2</sub></strong>: ângulos de incidência e de refração.</li>
+</ul>
+<p class="text-break">Consequência importante: ao passar para um meio <strong>mais refringente</strong>, o raio <strong>se aproxima da normal</strong>; ao passar para um meio menos refringente, <strong>se afasta da normal</strong>.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Reflexão total e ângulo limite</h3>
+                <p class="text-break">Quando a luz passa de um meio mais refringente para um menos refringente (por exemplo, da água para o ar), o ângulo de refração é maior que o de incidência. Existe um ângulo de incidência, chamado <strong>ângulo limite (L)</strong>, para o qual o raio refratado sai rasante (90°):</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">sen L = n<sub>menor</sub> / n<sub>maior</sub></div>
+<p class="text-break">Se o ângulo de incidência for <strong>maior que L</strong>, não há refração: toda a luz é refletida. Esse fenômeno, a <strong>reflexão total</strong>, explica o funcionamento das <strong>fibras ópticas</strong>, o brilho intenso do diamante e as miragens em estradas quentes.</p>
+<div class="alert alert-warning">A reflexão total só pode ocorrer quando a luz vai do meio <strong>mais</strong> refringente para o <strong>menos</strong> refringente.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Dioptro plano e profundidade aparente</h3>
+                <p class="text-break">Um <strong>dioptro plano</strong> é a superfície plana que separa dois meios transparentes, como a superfície de uma piscina. Por causa da refração, um objeto dentro da água parece estar mais perto da superfície do que realmente está. Para observação aproximadamente perpendicular:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">p' / p = n<sub>observador</sub> / n<sub>objeto</sub></div>
+<ul>
+<li><strong>p</strong>: profundidade real do objeto; <strong>p'</strong>: profundidade aparente.</li>
+<li><strong>n<sub>observador</sub></strong>: índice do meio onde está o observador; <strong>n<sub>objeto</sub></strong>: índice do meio onde está o objeto.</li>
+</ul>
+<p class="text-break">É por isso que uma piscina parece mais rasa do que é e que um lápis dentro de um copo d'água parece "quebrado".</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Dispersão da luz</h3>
+                <p class="text-break">O índice de refração de um meio depende da frequência (cor) da luz. No vidro e na água, a luz <strong>violeta</strong> tem o maior índice de refração e a menor velocidade, sofrendo o <strong>maior desvio</strong>; a luz <strong>vermelha</strong> tem o menor índice e sofre o menor desvio.</p>
+<p class="text-break">Assim, quando a luz branca atravessa um <strong>prisma</strong>, as cores se separam, formando o espectro. Esse fenômeno é a <strong>dispersão luminosa</strong>, que também explica o <strong>arco-íris</strong>: a luz solar sofre refração, reflexão interna e nova refração nas gotas de chuva, separando-se em cores.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplo resolvido</h3>
+                <div class="alert alert-info"><strong>Exemplo:</strong> Um raio de luz passa do ar (n = 1) para um vidro de índice √3, com ângulo de incidência de 60°. (a) Qual o ângulo de refração? (b) Qual a velocidade da luz nesse vidro?<br><strong>Resolução:</strong> (a) 1 · sen 60° = √3 · sen θ<sub>2</sub> ⇒ (√3/2) = √3 · sen θ<sub>2</sub> ⇒ sen θ<sub>2</sub> = 1/2 ⇒ θ<sub>2</sub> = 30°. O raio se aproximou da normal, como esperado.<br>(b) v = c / n = (3,0 × 10<sup>8</sup>) / √3 ≈ 1,73 × 10<sup>8</sup> m/s.</div>
+<div class="alert alert-info"><strong>Exemplo:</strong> Um peixe está a 2,0 m de profundidade em um lago (n<sub>água</sub> = 4/3). A que profundidade ele parece estar para uma pessoa fora da água, olhando quase na vertical?<br><strong>Resolução:</strong> p' = p · n<sub>ar</sub> / n<sub>água</sub> = 2,0 · 1 / (4/3) = 2,0 · 3/4 = 1,5 m.</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="espelhos-planos-e-esfericos.html" class="btn btn-outline-secondary">&larr; Espelhos planos e esféricos</a>
+                <a href="lentes-esfericas-e-instrumentos-opticos.html" class="btn btn-outline-secondary">Lentes esféricas e instrumentos ópticos &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

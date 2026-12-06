@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calorimetria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+           <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item active" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Termodinâmica</li>
+                    <li class="breadcrumb-item active">Calorimetria</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Calorimetria
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Calor sensível e calor latente</h3>
+                <p class="text-break">A <strong>calorimetria</strong> estuda as trocas de calor entre corpos. Quando um corpo recebe ou cede calor, dois efeitos podem ocorrer:</p>
+<ul><li><strong>Calor sensível</strong>: provoca variação de temperatura, sem mudança de estado físico.</li><li><strong>Calor latente</strong>: provoca mudança de estado físico, com a temperatura constante.</li></ul>
+<p class="text-break">Nesta página, focamos o calor sensível e as trocas de calor; o calor latente é detalhado no estudo das mudanças de estado físico. Por convenção, o calor <strong>recebido</strong> é positivo (Q &gt; 0) e o calor <strong>cedido</strong> é negativo (Q &lt; 0).</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Equação fundamental da calorimetria</h3>
+                <p class="text-break">A quantidade de calor sensível depende da massa do corpo, do material de que ele é feito e da variação de temperatura:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">Q = m · c · ΔT</div>
+<ul><li><strong>Q</strong>: quantidade de calor (cal ou J)</li><li><strong>m</strong>: massa (g ou kg)</li><li><strong>c</strong>: calor específico (cal/g·°C ou J/kg·K)</li><li><strong>ΔT</strong>: variação de temperatura (°C ou K)</li></ul>
+<p class="text-break">O <strong>calor específico</strong> indica quanto calor 1 g da substância precisa para variar 1 °C. A água tem c = 1 cal/g·°C, um valor alto: por isso ela esquenta e esfria lentamente, o que explica o clima mais ameno em regiões litorâneas.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Capacidade térmica</h3>
+                <p class="text-break">A <strong>capacidade térmica</strong> (C) é uma característica do <em>corpo</em>, e não apenas da substância. Ela indica a quantidade de calor que o corpo inteiro precisa receber para variar sua temperatura em 1 °C:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">C = Q/ΔT = m · c</div>
+<p class="text-break">Sua unidade usual é cal/°C. Uma panela grande de ferro e uma colher de ferro têm o mesmo calor específico, mas a panela tem capacidade térmica muito maior, pois sua massa é maior.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Trocas de calor e calorímetro</h3>
+                <p class="text-break">Um <strong>calorímetro</strong> é um recipiente termicamente isolado, usado para estudar trocas de calor. Se não há perdas para o ambiente, toda a energia cedida pelos corpos mais quentes é recebida pelos mais frios. Assim, a soma algébrica dos calores trocados é nula:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">Q<sub>1</sub> + Q<sub>2</sub> + Q<sub>3</sub> + ... = 0</div>
+<p class="text-break">Na prática, escrevemos Q = m · c · (T<sub>final</sub> − T<sub>inicial</sub>) para cada corpo, usando a mesma temperatura final de equilíbrio para todos, e resolvemos a equação. Se o próprio calorímetro participa das trocas, incluímos o termo C · ΔT dele.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplo resolvido</h3>
+                <div class="alert alert-info"><strong>Exemplo:</strong> Em um calorímetro ideal, misturam-se 200 g de água a 20 °C com 100 g de água a 80 °C. Qual é a temperatura de equilíbrio? (c<sub>água</sub> = 1 cal/g·°C)<br><strong>Resolução:</strong> Q<sub>fria</sub> + Q<sub>quente</sub> = 0<br>200 · 1 · (T − 20) + 100 · 1 · (T − 80) = 0<br>200T − 4000 + 100T − 8000 = 0<br>300T = 12000 → <strong>T = 40 °C</strong>.<br>Verificação: a água fria recebe 200 · 20 = 4000 cal e a quente cede 100 · 40 = 4000 cal.</div>
+<div class="alert alert-warning">A temperatura de equilíbrio sempre fica entre as temperaturas iniciais e mais próxima daquela do corpo de maior capacidade térmica.</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="calor-e-equilibrio-termico.html" class="btn btn-outline-secondary">&larr; Calor e equilíbrio térmico</a>
+                <a href="mudancas-de-estado-fisico.html" class="btn btn-outline-secondary">Mudanças de estado físico &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

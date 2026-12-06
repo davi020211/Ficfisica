@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espelhos planos e esféricos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+           <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item active" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Óptica</li>
+                    <li class="breadcrumb-item active">Espelhos planos e esféricos</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Espelhos planos e esféricos
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Imagem no espelho plano</h3>
+                <p class="text-break">No espelho plano, os raios refletidos divergem, e seus prolongamentos se encontram atrás do espelho. A imagem de um objeto real tem as seguintes características:</p>
+<ul>
+<li><strong>Virtual</strong> (formada pelos prolongamentos dos raios);</li>
+<li><strong>Direita</strong> e do <strong>mesmo tamanho</strong> do objeto;</li>
+<li><strong>Simétrica</strong>: está à mesma distância do espelho que o objeto;</li>
+<li><strong>Enantiomorfa</strong>: troca direita e esquerda, por isso a palavra AMBULÂNCIA é escrita invertida nos veículos.</li>
+</ul>
+<div class="alert alert-warning">Se o espelho se desloca com velocidade v em relação ao objeto parado, a imagem se desloca com velocidade 2v em relação ao objeto. Para uma pessoa se ver por inteiro, o espelho vertical precisa ter, no mínimo, metade da altura dela.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Elementos dos espelhos esféricos</h3>
+                <p class="text-break">Um espelho esférico é uma calota de esfera com uma das faces refletora. Se a face refletora for a interna, o espelho é <strong>côncavo</strong>; se for a externa, é <strong>convexo</strong>.</p>
+<ul>
+<li><strong>Centro de curvatura (C):</strong> centro da esfera que originou a calota.</li>
+<li><strong>Vértice (V):</strong> ponto central da calota.</li>
+<li><strong>Eixo principal:</strong> reta que passa por C e V.</li>
+<li><strong>Foco principal (F):</strong> ponto médio entre C e V. No côncavo é real; no convexo, virtual.</li>
+</ul>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">f = R / 2</div>
+<p class="text-break">Aqui <strong>f</strong> é a distância focal e <strong>R</strong> o raio de curvatura (em metros no SI, mas centímetros são comuns nos exercícios). Essas relações valem nas <strong>condições de Gauss</strong>: raios pouco inclinados e próximos do eixo principal.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Raios notáveis e construção de imagens</h3>
+                <p class="text-break">Para construir a imagem graficamente, bastam dois dos raios notáveis:</p>
+<ul>
+<li>Raio paralelo ao eixo principal reflete passando pelo foco (ou com prolongamento pelo foco, no convexo).</li>
+<li>Raio que passa pelo foco reflete paralelo ao eixo principal.</li>
+<li>Raio que passa pelo centro de curvatura reflete sobre si mesmo.</li>
+<li>Raio que incide no vértice reflete simetricamente em relação ao eixo.</li>
+</ul>
+<div class="table-responsive"><table class="table table-bordered table-sm"><thead class="table-light"><tr><th>Posição do objeto (côncavo)</th><th>Características da imagem</th></tr></thead><tbody>
+<tr><td>Além de C</td><td>Real, invertida, menor, entre F e C</td></tr>
+<tr><td>Sobre C</td><td>Real, invertida, igual, sobre C</td></tr>
+<tr><td>Entre C e F</td><td>Real, invertida, maior, além de C</td></tr>
+<tr><td>Sobre F</td><td>Imprópria (no infinito)</td></tr>
+<tr><td>Entre F e V</td><td>Virtual, direita, maior</td></tr>
+</tbody></table></div>
+<p class="text-break">No espelho <strong>convexo</strong>, para objeto real, a imagem é sempre virtual, direita e menor, o que amplia o campo visual (retrovisores e espelhos de garagem).</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Equação de Gauss e aumento linear</h3>
+                <p class="text-break">A posição e o tamanho da imagem podem ser calculados analiticamente:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">1/f = 1/p + 1/p'</div>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">A = i / o = −p' / p</div>
+<ul>
+<li><strong>f</strong>: distância focal; <strong>p</strong>: abscissa do objeto; <strong>p'</strong>: abscissa da imagem (todas na mesma unidade).</li>
+<li><strong>o</strong>: altura do objeto; <strong>i</strong>: altura da imagem.</li>
+<li><strong>A</strong>: aumento linear transversal (adimensional).</li>
+</ul>
+<p class="text-break">Se |A| &gt; 1, a imagem é ampliada; se |A| &lt; 1, é reduzida; se |A| = 1, tem o mesmo tamanho do objeto.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Convenção de sinais (referencial de Gauss)</h3>
+                <p class="text-break">As equações só funcionam se os sinais forem usados corretamente. No referencial de Gauss para espelhos, as abscissas são positivas na frente do espelho (lado de onde vem a luz):</p>
+<div class="table-responsive"><table class="table table-bordered table-sm"><thead class="table-light"><tr><th>Grandeza</th><th>Positivo (+)</th><th>Negativo (−)</th></tr></thead><tbody>
+<tr><td>p</td><td>Objeto real</td><td>Objeto virtual</td></tr>
+<tr><td>p'</td><td>Imagem real (na frente do espelho)</td><td>Imagem virtual (atrás do espelho)</td></tr>
+<tr><td>f e R</td><td>Espelho côncavo</td><td>Espelho convexo</td></tr>
+<tr><td>i e A</td><td>Imagem direita</td><td>Imagem invertida</td></tr>
+</tbody></table></div>
+<div class="alert alert-warning"><strong>Dica:</strong> para objeto real, imagem real é sempre invertida (A &lt; 0) e imagem virtual é sempre direita (A &gt; 0).</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplo resolvido</h3>
+                <div class="alert alert-info"><strong>Exemplo:</strong> Um objeto de 5 cm de altura é colocado a 30 cm de um espelho côncavo de raio de curvatura 40 cm. Determine a posição, o tamanho e as características da imagem.<br><strong>Resolução:</strong> f = R/2 = 20 cm (positivo, côncavo).<br>1/p' = 1/f − 1/p = 1/20 − 1/30 = (3 − 2)/60 = 1/60 ⇒ p' = 60 cm.<br>A = −p'/p = −60/30 = −2 ⇒ i = A · o = −2 · 5 = −10 cm.<br>A imagem é <strong>real</strong> (p' &gt; 0), <strong>invertida</strong> (A &lt; 0), <strong>ampliada</strong> (10 cm) e fica a 60 cm do espelho.</div>
+<div class="alert alert-info"><strong>Exemplo:</strong> Um objeto está a 20 cm de um espelho convexo de distância focal 20 cm. Onde se forma a imagem?<br><strong>Resolução:</strong> No convexo, f = −20 cm. 1/p' = −1/20 − 1/20 = −2/20 ⇒ p' = −10 cm. A = −(−10)/20 = +0,5. A imagem é virtual, direita e com metade do tamanho do objeto.</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="reflexao-da-luz.html" class="btn btn-outline-secondary">&larr; Reflexão da luz</a>
+                <a href="refracao-da-luz.html" class="btn btn-outline-secondary">Refração da luz &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reflexão da luz</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+           <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item active" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="../ficfisicanv.html">Início</a></li>
+                    <li class="breadcrumb-item">Óptica</li>
+                    <li class="breadcrumb-item active">Reflexão da luz</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Reflexão da luz
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Conceito de reflexão</h3>
+                <p class="text-break">A <strong>reflexão</strong> ocorre quando a luz incide sobre uma superfície e retorna ao meio de onde veio. Ela pode ser de dois tipos:</p>
+<ul>
+<li><strong>Reflexão regular (especular):</strong> ocorre em superfícies bem polidas, como espelhos; raios paralelos continuam paralelos após a reflexão, formando imagens nítidas.</li>
+<li><strong>Reflexão difusa:</strong> ocorre em superfícies irregulares; a luz se espalha em várias direções. É ela que nos permite enxergar a maioria dos objetos.</li>
+</ul>
+<p class="text-break">Na reflexão, a luz permanece no mesmo meio, portanto sua velocidade, frequência e comprimento de onda não mudam.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Leis da reflexão</h3>
+                <p class="text-break">Considere a <strong>reta normal</strong> (N), perpendicular à superfície no ponto de incidência. O ângulo de incidência <em>i</em> e o ângulo de reflexão <em>r</em> são sempre medidos em relação à normal.</p>
+<ol>
+<li><strong>1ª lei:</strong> o raio incidente, a reta normal e o raio refletido estão no mesmo plano.</li>
+<li><strong>2ª lei:</strong> o ângulo de reflexão é igual ao ângulo de incidência.</li>
+</ol>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">r = i</div>
+<div class="alert alert-warning"><strong>Cuidado:</strong> se o enunciado der o ângulo entre o raio e a <em>superfície</em>, o ângulo de incidência é o complemento: i = 90° − (ângulo com a superfície).</div>
+<p class="text-break">Se um espelho plano girar de um ângulo α, mantendo o raio incidente fixo, o raio refletido gira de <strong>2α</strong>.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Associação de espelhos planos</h3>
+                <p class="text-break">Dois espelhos planos que formam entre si um ângulo α produzem múltiplas imagens de um objeto colocado entre eles, porque a imagem de um espelho funciona como objeto para o outro. O número de imagens é:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">n = (360° / α) − 1</div>
+<ul>
+<li><strong>n</strong>: número de imagens formadas.</li>
+<li><strong>α</strong>: ângulo entre os espelhos, em graus.</li>
+</ul>
+<p class="text-break">A fórmula vale para qualquer posição do objeto quando 360°/α é um número <strong>par</strong>; se for ímpar, vale para o objeto no plano bissetor. Para espelhos paralelos (α = 0°), o número de imagens é, em tese, infinito.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplo resolvido</h3>
+                <div class="alert alert-info"><strong>Exemplo:</strong> (a) Um raio de luz incide em um espelho plano formando 30° com a superfície. Qual o ângulo entre o raio incidente e o refletido? (b) Quantas imagens são formadas por dois espelhos planos que formam 60° entre si?<br><strong>Resolução:</strong> (a) O ângulo de incidência é medido com a normal: i = 90° − 30° = 60°. Pela 2ª lei, r = 60°. O ângulo entre os raios incidente e refletido é i + r = 120°.<br>(b) n = 360°/60° − 1 = 6 − 1 = 5 imagens.</div>
+<p class="text-break">Esse tipo de associação é usado em caleidoscópios, em provadores de lojas e em efeitos de cenografia.</p>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="principios-da-optica-geometrica.html" class="btn btn-outline-secondary">&larr; Princípios da óptica geométrica</a>
+                <a href="espelhos-planos-e-esfericos.html" class="btn btn-outline-secondary">Espelhos planos e esféricos &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Física</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-0" href="index.html">
+                <img src="img\F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#mecanica">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="#termodinamica">Termodinâmica</a></li>
+                            <li><a class="dropdown-item" href="#eletromagnetismo">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="#optica">Óptica</a></li>
+                            <li><a class="dropdown-item" href="#ondulatoria">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <!-- BANNER / CAROUSEL -->
+    <div id="banner" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#banner" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#banner" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#banner" data-bs-slide-to="2"></button>
+            <button type="button" data-bs-target="#banner" data-bs-slide-to="3"></button>
+
+        </div>
+
+        <div class="carousel-inner">
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="img/carousel/mecanica.png" class="d-block w-100" alt="Mecânica"
+                        style="height: 400px; object-fit: cover;">
+                    <div class="carousel-caption">
+                        <h2>Mecânica</h2>
+                        <p>Estude os movimentos, as forças e a energia dos corpos.</p>
+                        <a href="#mecanica" class="btn btn-light">Ir ver</a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img/carousel/termodinamica.png" class="d-block w-100" alt="Termodinâmica"
+                        style="height: 400px; object-fit: cover;">
+                    <div class="carousel-caption">
+                        <h2>Termodinâmica</h2>
+                        <p>Aprenda sobre calor, temperatura e transformações de energia.</p>
+                        <a href="#termodinamica" class="btn btn-light">Ir ver</a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img\carousel\eletromagnetismo.png" class="d-block w-100" alt="Eletromagnetismo"
+                        style="height: 400px; object-fit: cover;">
+                    <div class="carousel-caption">
+                        <h2>Eletromagnetismo</h2>
+                        <p>Conheça os fenômenos elétricos e magnético.</p>
+                        <a href="#eletromagnetismo" class="btn btn-light">Ir ver</a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img\carousel\optica.png" class="d-block w-100" alt="Eletromagnetismo"
+                        style="height: 400px; object-fit: cover;">
+                    <div class="carousel-caption">
+                        <h2>Óptica</h2>
+                        <p>Explore o comportamento da luz e os fenômenos luminosos.</p>
+                        <a href="#eletromagnetismo" class="btn btn-light">Ir ver</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#banner" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#banner" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- CONTEÚDOS -->
+
+    <main class="container my-5 border pb-4" style="border-radius: 5%;">
+
+        <div class="text-center fs-1">
+    Conteúdo
+</div>
+
+        <section class="mb-4">
+            <h2 class="mb-3">
+                <button class="btn btn-light w-100 text-start fs-3" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                    Mecânica
+                </button>
+            </h2>
+            <div class="collapse" id="collapse1">
+                <div class="card card-body">
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Grandezas fisicas e unidades de medida</h5>
+                            <a href="ficfisica\mecanica\/grandezas-fisicas-e-unidades-de-medida.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Sistema internacional de unidades</h5>
+                            <a href="ficfisica\mecanica\/sistema-internacional-de-unidades.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Cinematica escalar</h5>
+                            <a href="ficfisica\mecanica\/cinematica-escalar.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Movimento uniforme</h5>
+                            <a href="ficfisica\mecanica\/movimento-uniforme.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Movimento uniformemente variado</h5>
+                            <a href="ficfisica\mecanica\/movimento-uniformemente-variado.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Queda livre e lancamento vertical</h5>
+                            <a href="ficfisica\mecanica\/queda-livre-e-lancamento-vertical.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Lancamento horizontal e obliquo</h5>
+                            <a href="ficfisica\mecanica\/lancamento-horizontal-e-obliquo.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Movimento circular</h5>
+                            <a href="ficfisica\mecanica\/movimento-circular.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Leis de newton</h5>
+                            <a href="ficfisica\mecanica\/leis-de-newton.html" class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Forca de atrito</h5>
+                            <a href="ficfisica\mecanica\/forca-de-atrito.html" class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Trabalho e potencia</h5>
+                            <a href="ficfisica\mecanica\/trabalho-e-potencia.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Energia cinetica e potencial</h5>
+                            <a href="ficfisica\mecanica\/energia-cinetica-e-potencial.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Conservacao da energia mecanica</h5>
+                            <a href="ficfisica\mecanica\/conservacao-da-energia-mecanica.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Impulso e quantidade de movimento</h5>
+                            <a href="ficfisica\mecanica\/impulso-e-quantidade-de-movimento.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Estatica equilibrio e gravitacao</h5>
+                            <a href="ficfisica\mecanica\/estatica-equilibrio-e-gravitacao.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="mb-4">
+            <h2 class="mb-3">
+                <button class="btn btn-light w-100 text-start fs-3" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                    Termodinâmica
+                </button>
+            </h2>
+            <div class="collapse" id="collapse2">
+                <div class="card card-body">
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Temperatura e escalas termometricas</h5>
+                            <a href="ficfisica\termodinamica\temperatura-e-escalas-termometricas.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Dilatacao termica</h5>
+                            <a href="ficfisica\termodinamica\dilatacao-termica.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Calor e equilibrio termico</h5>
+                            <a href="ficfisica\termodinamica\calor-e-equilibrio-termico.html" class="btn btn-light">Veja
+                                o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Calorimetria</h5>
+                            <a href="ficfisica\termodinamica\calorimetria.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Mudancas de estado fisico</h5>
+                            <a href="ficfisica\termodinamica\mudancas-de-estado-fisico.html" class="btn btn-light">Veja
+                                o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Propagacao do calor</h5>
+                            <a href="ficfisica\termodinamica\propagacao-do-calor.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Gases e transformacoes gasosas</h5>
+                            <a href="ficfisica\termodinamica\gases-e-transformacoes-gasosas.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Leis da termodinamica e maquinas termicas</h5>
+                            <a href="ficfisica\termodinamica\leis-da-termodinamica-e-maquinas-termicas.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="mb-4">
+            <h2 class="mb-3">
+                <button class="btn btn-light w-100 text-start fs-3" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                    Eletromagnetismo
+                </button>
+            </h2>
+            <div class="collapse" id="collapse3">
+                <div class="card card-body">
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Carga eletrica</h5>
+                            <a href="ficfisica\eletromagnetismo\carga-eletrica.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Processos de eletrizacao</h5>
+                            <a href="ficfisica\eletromagnetismo\processos-de-eletrizacao.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Condutores e isolantes</h5>
+                            <a href="ficfisica\eletromagnetismo\condutores-e-isolantes.html" class="btn btn-light">Veja
+                                o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Lei de coulomb</h5>
+                            <a href="ficfisica\eletromagnetismo\lei-de-coulomb.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Campo eletrico</h5>
+                            <a href="ficfisica\eletromagnetismo\campo-eletrico.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Potencial eletrico e tensao</h5>
+                            <a href="ficfisica\eletromagnetismo\potencial-eletrico-e-tensao.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Corrente eletrica</h5>
+                            <a href="ficfisica\eletromagnetismo\corrente-eletrica.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Resistencia eletrica e lei de ohm</h5>
+                            <a href="ficfisica\eletromagnetismo\resistencia-eletrica-e-lei-de-ohm.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Associacao de resistores</h5>
+                            <a href="ficfisica\eletromagnetismo\associacao-de-resistores.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Potencia e energia eletrica</h5>
+                            <a href="ficfisica\eletromagnetismo\potencia-e-energia-eletrica.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Campo magnetico e magnetismo</h5>
+                            <a href="ficfisica\eletromagnetismo\campo-magnetico-e-magnetismo.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Inducao eletromagnetica</h5>
+                            <a href="ficfisica\eletromagnetismo\inducao-eletromagnetica.html" class="btn btn-light">Veja
+                                o conteúdo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="mb-4">
+            <h2 class="mb-3">
+                <button class="btn btn-light w-100 text-start fs-3" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                    Óptica
+                </button>
+            </h2>
+            <div class="collapse" id="collapse4">
+                <div class="card card-body">
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Natureza e propagacao da luz</h5>
+                            <a href="ficfisica\optica\natureza-e-propagacao-da-luz.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Principios da optica geometrica</h5>
+                            <a href="ficfisica\optica\principios-da-optica-geometrica.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Reflexao da luz</h5>
+                            <a href="ficfisica\optica\reflexao-da-luz.html" class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Espelhos planos e esfericos</h5>
+                            <a href="ficfisica\optica\espelhos-planos-e-esfericos.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Refracao da luz</h5>
+                            <a href="ficfisica\optica\refracao-da-luz.html" class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Lentes esfericas e instrumentos opticos</h5>
+                            <a href="ficfisica\optica\lentes-esfericas-e-instrumentos-opticos.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="mb-4">
+            <h2 class="mb-3">
+                <button class="btn btn-light w-100 text-start fs-3" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                    Ondulatória
+                </button>
+            </h2>
+            <div class="collapse" id="collapse5">
+                <div class="card card-body">
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Conceito e classificacao das ondas</h5>
+                            <a href="ficfisica\ondulatoria\conceito-e-classificacao-das-ondas.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Elementos e caracteristicas das ondas</h5>
+                            <a href="ficfisica\ondulatoria\elementos-e-caracteristicas-das-ondas.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Equacao fundamental da ondulatoria</h5>
+                            <a href="ficfisica\ondulatoria\equacao-fundamental-da-ondulatoria.html"
+                                class="btn btn-light">Veja o conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Fenomenos ondulatorios</h5>
+                            <a href="ficfisica\ondulatoria\fenomenos-ondulatorios.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Ondas sonoras e acustica</h5>
+                            <a href="ficfisica\ondulatoria\ondas-sonoras-e-acustica.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Efeito doppler</h5>
+                            <a href="ficfisica\ondulatoria\efeito-doppler.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Interferencia e difracao</h5>
+                            <a href="ficfisica\ondulatoria\interferencia-e-difracao.html" class="btn btn-light">Veja o
+                                conteúdo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+
+    <!-- JAVASCRIPT BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

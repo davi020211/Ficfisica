@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Associação de resistores</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item active" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Eletromagnetismo</li>
+                    <li class="breadcrumb-item active">Associação de resistores</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Associação de resistores
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Introdução</h3>
+                <p class="text-break">Em muitos circuitos, vários resistores são ligados entre si. Para analisar esses circuitos, é útil substituir o conjunto por um único <strong>resistor equivalente</strong> (R<sub>eq</sub>), que, submetido à mesma tensão total, é percorrido pela mesma corrente total.</p>
+<p class="text-break">As associações básicas são a <strong>em série</strong>, a <strong>em paralelo</strong> e a <strong>mista</strong>, que combina as duas anteriores. Reconhecer o tipo de ligação é o primeiro passo para resolver qualquer problema de circuitos.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Associação em série</h3>
+                <p class="text-break">Na associação em série, os resistores são ligados um após o outro, formando um único caminho para a corrente. Características:</p>
+<ul>
+<li>A <strong>corrente é a mesma</strong> em todos os resistores.</li>
+<li>A tensão total se divide: U = U<sub>1</sub> + U<sub>2</sub> + ... + U<sub>n</sub>.</li>
+<li>Se um resistor queimar, o circuito todo se interrompe.</li>
+</ul>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">R<sub>eq</sub> = R<sub>1</sub> + R<sub>2</sub> + ... + R<sub>n</sub></div>
+<p class="text-break">A resistência equivalente em série é sempre <strong>maior</strong> que a maior das resistências associadas.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Associação em paralelo</h3>
+                <p class="text-break">Na associação em paralelo, os resistores são ligados aos mesmos dois pontos, oferecendo caminhos alternativos para a corrente. Características:</p>
+<ul>
+<li>A <strong>tensão é a mesma</strong> em todos os resistores.</li>
+<li>A corrente total se divide: i = i<sub>1</sub> + i<sub>2</sub> + ... + i<sub>n</sub>.</li>
+<li>Se um resistor queimar, os demais continuam funcionando. Por isso as instalações residenciais são em paralelo.</li>
+</ul>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">1 / R<sub>eq</sub> = 1 / R<sub>1</sub> + 1 / R<sub>2</sub> + ... + 1 / R<sub>n</sub></div>
+<p class="text-break">Casos práticos: para <strong>dois resistores</strong>, R<sub>eq</sub> = (R<sub>1</sub> · R<sub>2</sub>) / (R<sub>1</sub> + R<sub>2</sub>); para <strong>n resistores iguais</strong> a R, R<sub>eq</sub> = R / n. A resistência equivalente em paralelo é sempre <strong>menor</strong> que a menor das resistências.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Associação mista e curto-circuito</h3>
+                <p class="text-break">Na <strong>associação mista</strong>, há trechos em série e trechos em paralelo. A estratégia é resolver por partes: calcule primeiro os grupos mais internos (série ou paralelo) e vá simplificando o circuito até restar um único resistor equivalente.</p>
+<p class="text-break">Um <strong>curto-circuito</strong> ocorre quando dois pontos de um circuito são ligados por um fio de resistência desprezível. A ddp entre esses pontos torna-se zero, e os resistores ligados entre eles deixam de ser percorridos por corrente, podendo ser retirados da análise.</p>
+<div class="alert alert-warning"><strong>Dica:</strong> nomeie os nós do circuito com letras. Pontos ligados apenas por fio ideal recebem a mesma letra; isso ajuda a enxergar quais resistores estão em paralelo.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplos resolvidos</h3>
+                <div class="alert alert-info"><strong>Exemplo 1 (série):</strong> Três resistores de 2 Ω, 3 Ω e 5 Ω estão em série, ligados a uma fonte de 20 V. Determine a corrente e a tensão em cada resistor.<br><strong>Resolução:</strong> R<sub>eq</sub> = 2 + 3 + 5 = 10 Ω. i = U / R<sub>eq</sub> = 20 / 10 = 2 A.<br>U<sub>1</sub> = 2 · 2 = 4 V; U<sub>2</sub> = 3 · 2 = 6 V; U<sub>3</sub> = 5 · 2 = 10 V. Soma: 4 + 6 + 10 = 20 V.</div>
+<div class="alert alert-info"><strong>Exemplo 2 (paralelo):</strong> Dois resistores de 6 Ω e 3 Ω estão em paralelo, ligados a 12 V. Determine R<sub>eq</sub> e as correntes.<br><strong>Resolução:</strong> R<sub>eq</sub> = (6 · 3) / (6 + 3) = 18 / 9 = 2 Ω.<br>i<sub>1</sub> = 12 / 6 = 2 A; i<sub>2</sub> = 12 / 3 = 4 A; corrente total i = 2 + 4 = 6 A (confere: 12 / 2 = 6 A).</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="resistencia-eletrica-e-lei-de-ohm.html" class="btn btn-outline-secondary">&larr; Resistência elétrica e Lei de Ohm</a>
+                <a href="potencia-e-energia-eletrica.html" class="btn btn-outline-secondary">Potência e energia elétrica &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

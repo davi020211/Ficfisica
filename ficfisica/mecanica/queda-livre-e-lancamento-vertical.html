@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queda livre e lançamento vertical</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+           <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Mecânica</li>
+                    <li class="breadcrumb-item active">Queda livre e lançamento vertical</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Queda livre e lançamento vertical
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">O que é queda livre</h3>
+                <p class="text-break">A <strong>queda livre</strong> é o movimento de um corpo abandonado a partir do repouso, sujeito apenas à força peso, ou seja, desprezando a resistência do ar. Nessas condições, todos os corpos caem com a mesma aceleração, a <strong>aceleração da gravidade</strong> g, independentemente de sua massa.</p>
+<p class="text-break">Essa ideia, defendida por Galileu, contraria a intuição de que objetos pesados caem mais rápido. Na prática, uma pena cai mais devagar que uma pedra por causa do ar; no vácuo, ambas caem juntas. Próximo à superfície da Terra, g ≈ 9,8 m/s<sup>2</sup>; nos exemplos desta página usaremos <strong>g = 10 m/s<sup>2</sup></strong>.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Equações da queda livre</h3>
+                <p class="text-break">A queda livre é um MUV com v<sub>0</sub> = 0 e a = g. Orientando o eixo para baixo, a partir do ponto de partida, as equações ficam:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">v = g · t &nbsp;&nbsp;&nbsp; h = (g · t<sup>2</sup>) / 2 &nbsp;&nbsp;&nbsp; v<sup>2</sup> = 2 · g · h</div>
+<ul>
+<li>v: velocidade no instante t (m/s)</li>
+<li>h: altura percorrida na queda (m)</li>
+<li>g: aceleração da gravidade (m/s<sup>2</sup>)</li>
+<li>t: tempo de queda (s)</li>
+</ul>
+<p class="text-break">Uma consequência interessante: em intervalos de tempo iguais e consecutivos, as distâncias percorridas na queda livre são proporcionais aos números ímpares 1, 3, 5, 7... (regra de Galileu).</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Lançamento vertical para cima</h3>
+                <p class="text-break">No <strong>lançamento vertical para cima</strong>, o corpo parte com velocidade inicial v<sub>0</sub> e sobe em movimento retardado até parar no ponto mais alto; depois, desce em queda livre. Orientando o eixo para cima, a aceleração vale −g:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">v = v<sub>0</sub> − g · t &nbsp;&nbsp;&nbsp; h = v<sub>0</sub> · t − (g · t<sup>2</sup>) / 2</div>
+<p class="text-break">No ponto de altura máxima, v = 0. Daí obtemos:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">t<sub>subida</sub> = v<sub>0</sub> / g &nbsp;&nbsp;&nbsp; H<sub>máx</sub> = v<sub>0</sub><sup>2</sup> / (2g)</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Simetria do movimento</h3>
+                <p class="text-break">Desprezando a resistência do ar, o lançamento vertical apresenta <strong>simetria</strong>:</p>
+<ul>
+<li>O tempo de subida é igual ao tempo de descida até o mesmo nível.</li>
+<li>Ao passar por um mesmo ponto, o corpo tem a mesma velocidade em módulo na subida e na descida, mas em sentidos opostos.</li>
+<li>O corpo volta ao ponto de lançamento com velocidade de mesmo módulo que v<sub>0</sub>.</li>
+</ul>
+<div class="alert alert-warning">Erro comum: no ponto mais alto, a velocidade é zero, mas a aceleração <strong>não</strong> é zero. Ela continua valendo g, apontando para baixo, durante todo o movimento.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplos resolvidos</h3>
+                <div class="alert alert-info"><strong>Exemplo 1:</strong> Uma pedra é abandonada do alto de um prédio de 45 m. Usando g = 10 m/s<sup>2</sup> e desprezando o ar, determine o tempo de queda e a velocidade ao chegar ao solo.<br><strong>Resolução:</strong> h = g · t<sup>2</sup> / 2 ⇒ 45 = 5t<sup>2</sup> ⇒ t<sup>2</sup> = 9 ⇒ t = 3 s. Velocidade: v = g · t = 10 · 3 = 30 m/s.</div>
+<div class="alert alert-info"><strong>Exemplo 2:</strong> Uma bola é lançada verticalmente para cima com velocidade de 20 m/s. Com g = 10 m/s<sup>2</sup>, determine o tempo de subida e a altura máxima.<br><strong>Resolução:</strong> t<sub>subida</sub> = 20 / 10 = 2 s. H<sub>máx</sub> = 20<sup>2</sup> / (2 · 10) = 400 / 20 = 20 m. Pela simetria, a bola volta à mão após 4 s.</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="movimento-uniformemente-variado.html" class="btn btn-outline-secondary">&larr; Movimento uniformemente variado (MUV)</a>
+                <a href="lancamento-horizontal-e-obliquo.html" class="btn btn-outline-secondary">Lançamento horizontal e oblíquo &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

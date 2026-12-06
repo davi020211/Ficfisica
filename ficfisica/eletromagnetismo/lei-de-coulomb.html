@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lei de Coulomb</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item active" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Eletromagnetismo</li>
+                    <li class="breadcrumb-item active">Lei de Coulomb</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Lei de Coulomb
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Introdução</h3>
+                <p class="text-break">A <strong>Lei de Coulomb</strong>, formulada por Charles-Augustin de Coulomb em 1785, descreve a força de interação entre duas cargas elétricas puntiformes, isto é, corpos eletrizados com dimensões desprezíveis em comparação com a distância entre eles.</p>
+<p class="text-break">Essa força pode ser de <strong>atração</strong> (cargas de sinais opostos) ou de <strong>repulsão</strong> (cargas de mesmo sinal). Ela atua ao longo da reta que une as duas cargas e obedece à terceira lei de Newton: as forças sobre cada carga têm mesmo módulo, mesma direção e sentidos opostos.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Fórmula da força elétrica</h3>
+                <p class="text-break">O módulo da força elétrica é diretamente proporcional ao produto dos módulos das cargas e inversamente proporcional ao quadrado da distância entre elas:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">F = k · |Q<sub>1</sub>| · |Q<sub>2</sub>| / d<sup>2</sup></div>
+<ul>
+<li><strong>F</strong>: módulo da força elétrica, em newton (N);</li>
+<li><strong>k</strong>: constante eletrostática; no vácuo, k = 9 × 10<sup>9</sup> N·m²/C²;</li>
+<li><strong>Q<sub>1</sub>, Q<sub>2</sub></strong>: cargas elétricas, em coulomb (C);</li>
+<li><strong>d</strong>: distância entre as cargas, em metro (m).</li>
+</ul>
+<p class="text-break">Na fórmula usam-se os módulos das cargas; o sentido da força (atração ou repulsão) é definido pelos sinais.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Dependência com a distância</h3>
+                <p class="text-break">Como a força varia com o inverso do quadrado da distância, pequenas mudanças em d causam grandes variações em F. Essa relação é muito cobrada em provas:</p>
+<div class="table-responsive"><table class="table table-bordered table-sm"><thead class="table-light"><tr><th>Distância</th><th>Força</th></tr></thead><tbody>
+<tr><td>d</td><td>F</td></tr>
+<tr><td>2d</td><td>F/4</td></tr>
+<tr><td>3d</td><td>F/9</td></tr>
+<tr><td>d/2</td><td>4F</td></tr>
+</tbody></table></div>
+<p class="text-break">Já em relação às cargas, a dependência é linear: dobrar uma das cargas dobra a força; dobrar as duas quadruplica a força.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplo resolvido</h3>
+                <div class="alert alert-info"><strong>Exemplo:</strong> Duas cargas puntiformes Q<sub>1</sub> = 2 μC e Q<sub>2</sub> = 3 μC estão no vácuo, separadas por 30 cm. Determine a intensidade da força entre elas e diga se é de atração ou de repulsão.<br><strong>Resolução:</strong> Convertendo: Q<sub>1</sub> = 2 × 10<sup>−6</sup> C, Q<sub>2</sub> = 3 × 10<sup>−6</sup> C, d = 0,3 m.<br>F = 9 × 10<sup>9</sup> · (2 × 10<sup>−6</sup> · 3 × 10<sup>−6</sup>) / (0,3)<sup>2</sup><br>F = 9 × 10<sup>9</sup> · 6 × 10<sup>−12</sup> / 0,09 = 5,4 × 10<sup>−2</sup> / 0,09 = 0,6 N.<br>Como as cargas têm o mesmo sinal, a força é de <strong>repulsão</strong>.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Comparação com a gravitação</h3>
+                <p class="text-break">A Lei de Coulomb tem a mesma estrutura matemática da Lei da Gravitação Universal de Newton (F = G · m<sub>1</sub> · m<sub>2</sub> / d<sup>2</sup>), mas há diferenças importantes:</p>
+<ul>
+<li>A força gravitacional é sempre de atração; a elétrica pode ser de atração ou de repulsão.</li>
+<li>A força elétrica é muito mais intensa: entre um próton e um elétron, ela é cerca de 10<sup>39</sup> vezes maior que a gravitacional.</li>
+<li>A constante k depende do meio em que as cargas estão; G é uma constante universal.</li>
+</ul>
+<div class="alert alert-warning"><strong>Dica:</strong> sempre converta as unidades para o SI (C e m) antes de aplicar a fórmula. Erros com μC e cm são os mais comuns.</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="condutores-e-isolantes.html" class="btn btn-outline-secondary">&larr; Condutores e isolantes</a>
+                <a href="campo-eletrico.html" class="btn btn-outline-secondary">Campo elétrico &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

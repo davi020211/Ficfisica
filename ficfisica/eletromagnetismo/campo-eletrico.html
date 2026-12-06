@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campo elétrico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item active" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Eletromagnetismo</li>
+                    <li class="breadcrumb-item active">Campo elétrico</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Campo elétrico
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Conceito de campo elétrico</h3>
+                <p class="text-break">Toda carga elétrica modifica a região do espaço ao seu redor, criando um <strong>campo elétrico</strong>. Qualquer outra carga colocada nessa região sofre uma força elétrica. Assim, o campo é o "intermediário" da interação entre cargas.</p>
+<p class="text-break">O campo elétrico é uma grandeza <strong>vetorial</strong>. Ele é definido pela força que atua sobre uma carga de prova q colocada em um ponto:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">E = F / q</div>
+<ul>
+<li><strong>E</strong>: intensidade do campo elétrico, em newton por coulomb (N/C) ou volt por metro (V/m);</li>
+<li><strong>F</strong>: força elétrica sobre a carga de prova, em newton (N);</li>
+<li><strong>q</strong>: carga de prova, em coulomb (C).</li>
+</ul>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Direção e sentido</h3>
+                <p class="text-break">O sentido do vetor campo elétrico depende do sinal da carga que o cria:</p>
+<ul>
+<li>Carga <strong>positiva</strong>: o campo é de <strong>afastamento</strong> (aponta para fora da carga).</li>
+<li>Carga <strong>negativa</strong>: o campo é de <strong>aproximação</strong> (aponta para a carga).</li>
+</ul>
+<p class="text-break">Já a força sobre uma carga de prova depende do sinal dela: se q &gt; 0, a força tem o <strong>mesmo sentido</strong> do campo; se q &lt; 0, a força tem <strong>sentido oposto</strong> ao campo.</p>
+<p class="text-break">As <strong>linhas de força</strong> representam o campo graficamente: saem das cargas positivas, chegam às negativas e são mais próximas onde o campo é mais intenso. Linhas de força nunca se cruzam.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Campo de uma carga puntiforme</h3>
+                <p class="text-break">Combinando a definição de campo com a Lei de Coulomb, obtém-se a intensidade do campo criado por uma carga puntiforme Q a uma distância d:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">E = k · |Q| / d<sup>2</sup></div>
+<ul>
+<li><strong>k</strong> = 9 × 10<sup>9</sup> N·m²/C² (no vácuo);</li>
+<li><strong>Q</strong>: carga que gera o campo, em C;</li>
+<li><strong>d</strong>: distância da carga ao ponto, em m.</li>
+</ul>
+<p class="text-break">Note que o campo não depende da carga de prova, apenas da carga geradora e da distância. Quando há várias cargas, o campo resultante em um ponto é a <strong>soma vetorial</strong> dos campos de cada uma (princípio da superposição).</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Campo elétrico uniforme</h3>
+                <p class="text-break">Um <strong>campo elétrico uniforme</strong> tem a mesma intensidade, direção e sentido em todos os pontos. Ele é obtido, aproximadamente, entre duas placas planas e paralelas, carregadas com cargas de mesmo módulo e sinais opostos (como em um capacitor plano).</p>
+<p class="text-break">Nesse caso, as linhas de força são retas paralelas e igualmente espaçadas, indo da placa positiva para a negativa. Uma carga colocada nesse campo sofre força constante e, portanto, executa movimento com aceleração constante (a = F / m = q · E / m).</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplo resolvido</h3>
+                <div class="alert alert-info"><strong>Exemplo:</strong> Uma carga puntiforme Q = 4 μC está no vácuo. (a) Qual é a intensidade do campo elétrico a 20 cm dela? (b) Qual força atua sobre uma carga q = −2 nC colocada nesse ponto?<br><strong>Resolução:</strong> (a) E = k · |Q| / d<sup>2</sup> = 9 × 10<sup>9</sup> · 4 × 10<sup>−6</sup> / (0,2)<sup>2</sup> = 3,6 × 10<sup>4</sup> / 0,04 = 9 × 10<sup>5</sup> N/C, apontando para fora de Q (carga positiva).<br>(b) F = |q| · E = 2 × 10<sup>−9</sup> · 9 × 10<sup>5</sup> = 1,8 × 10<sup>−3</sup> N. Como q é negativa, a força tem sentido oposto ao campo, ou seja, aponta para Q (atração).</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="lei-de-coulomb.html" class="btn btn-outline-secondary">&larr; Lei de Coulomb</a>
+                <a href="potencial-eletrico-e-tensao.html" class="btn btn-outline-secondary">Potencial elétrico e tensão &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

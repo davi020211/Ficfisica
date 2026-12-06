@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movimento circular</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+           <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Mecânica</li>
+                    <li class="breadcrumb-item active">Movimento circular</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Movimento circular
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Grandezas do movimento circular</h3>
+                <p class="text-break">No <strong>movimento circular</strong>, o corpo descreve uma trajetória em forma de circunferência, como os ponteiros de um relógio, as pás de um ventilador ou um satélite em órbita circular. Quando o corpo percorre arcos iguais em tempos iguais, temos o <strong>movimento circular uniforme (MCU)</strong>.</p>
+<p class="text-break">Duas grandezas descrevem a repetição do movimento:</p>
+<ul>
+<li><strong>Período (T)</strong>: tempo para completar uma volta, em segundos (s).</li>
+<li><strong>Frequência (f)</strong>: número de voltas por unidade de tempo, em hertz (Hz = 1/s). Também se usa rpm (rotações por minuto); 60 rpm = 1 Hz.</li>
+</ul>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">f = 1 / T</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Velocidade angular e velocidade linear</h3>
+                <p class="text-break">A <strong>velocidade angular</strong> ω indica o ângulo descrito por unidade de tempo, medido em radianos por segundo (rad/s). Em uma volta completa, o ângulo é 2π rad. Já a <strong>velocidade linear</strong> (ou escalar) v é a rapidez com que o corpo percorre o arco da circunferência:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">ω = 2π / T = 2π · f &nbsp;&nbsp;&nbsp; v = ω · R</div>
+<ul>
+<li>ω: velocidade angular (rad/s)</li>
+<li>v: velocidade linear (m/s)</li>
+<li>R: raio da trajetória (m)</li>
+</ul>
+<p class="text-break">Em um disco girando, todos os pontos têm a mesma ω, mas os pontos mais afastados do centro têm maior velocidade linear.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Aceleração centrípeta</h3>
+                <p class="text-break">Mesmo no MCU, em que o módulo da velocidade é constante, existe aceleração. Isso porque a velocidade é um vetor e sua <strong>direção muda</strong> a cada instante. A aceleração responsável por essa mudança aponta sempre para o centro da circunferência e chama-se <strong>aceleração centrípeta</strong>:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">a<sub>cp</sub> = v<sup>2</sup> / R = ω<sup>2</sup> · R</div>
+<ul>
+<li>a<sub>cp</sub>: aceleração centrípeta (m/s<sup>2</sup>)</li>
+<li>v: velocidade linear (m/s)</li>
+<li>R: raio (m)</li>
+</ul>
+<div class="alert alert-warning">O MCU <strong>não</strong> é um movimento com aceleração nula: a aceleração tangencial é zero, mas a centrípeta não.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Transmissão de movimento</h3>
+                <p class="text-break">Engrenagens, polias e correias transmitem movimento circular, como nas bicicletas e nos motores. Há duas situações típicas:</p>
+<ul>
+<li><strong>Polias ligadas por correia ou engrenagens em contato</strong>: os pontos da periferia têm a <strong>mesma velocidade linear</strong>. Assim, v<sub>A</sub> = v<sub>B</sub> ⇒ f<sub>A</sub> · R<sub>A</sub> = f<sub>B</sub> · R<sub>B</sub>. A polia menor gira mais rápido.</li>
+<li><strong>Polias presas ao mesmo eixo (coaxiais)</strong>: têm a <strong>mesma velocidade angular</strong> e a mesma frequência; ω<sub>A</sub> = ω<sub>B</sub>.</li>
+</ul>
+<p class="text-break">Na bicicleta, a coroa (pedal) e a catraca estão ligadas pela corrente (mesma v), e a catraca e a roda traseira estão no mesmo eixo (mesma ω).</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplo resolvido</h3>
+                <div class="alert alert-info"><strong>Exemplo:</strong> Uma roda de raio 0,5 m gira com frequência constante de 2 Hz. Determine o período, a velocidade angular, a velocidade linear de um ponto da borda e sua aceleração centrípeta (use π ≈ 3,14).<br><strong>Resolução:</strong> T = 1 / f = 1 / 2 = 0,5 s. ω = 2π · f = 2π · 2 = 4π ≈ 12,56 rad/s. v = ω · R = 4π · 0,5 = 2π ≈ 6,28 m/s. a<sub>cp</sub> = v<sup>2</sup> / R = (2π)<sup>2</sup> / 0,5 = 8π<sup>2</sup> ≈ 78,9 m/s<sup>2</sup>.</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="lancamento-horizontal-e-obliquo.html" class="btn btn-outline-secondary">&larr; Lançamento horizontal e oblíquo</a>
+                <a href="leis-de-newton.html" class="btn btn-outline-secondary">Leis de Newton &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

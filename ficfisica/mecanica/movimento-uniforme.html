@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movimento uniforme (MU)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+           <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Início</a></li>
+                    <li class="breadcrumb-item">Mecânica</li>
+                    <li class="breadcrumb-item active">Movimento uniforme (MU)</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Movimento uniforme (MU)
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Características do MU</h3>
+                <p class="text-break">O <strong>movimento uniforme (MU)</strong> é aquele em que a velocidade escalar é <strong>constante e diferente de zero</strong>. Assim, o corpo percorre distâncias iguais em intervalos de tempo iguais, e a aceleração escalar é nula.</p>
+<p class="text-break">Quando a trajetória é uma reta, falamos em <strong>movimento retilíneo uniforme (MRU)</strong>. Exemplos aproximados: um carro com o piloto automático ligado em uma estrada reta, ou a luz se propagando no vácuo. Como a velocidade é constante, a velocidade média coincide com a velocidade instantânea em qualquer momento.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Função horária da posição</h3>
+                <p class="text-break">Partindo de v = Δs / Δt com velocidade constante, obtemos a equação que fornece a posição em cada instante:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">s = s<sub>0</sub> + v · t</div>
+<ul>
+<li>s: posição no instante t (m)</li>
+<li>s<sub>0</sub>: posição inicial, em t = 0 (m)</li>
+<li>v: velocidade constante (m/s); positiva no movimento progressivo e negativa no retrógrado</li>
+<li>t: instante de tempo (s)</li>
+</ul>
+<p class="text-break">É uma função do 1º grau em t: s<sub>0</sub> é o coeficiente linear e v é o coeficiente angular.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Gráficos do MU</h3>
+                <p class="text-break">Os gráficos ajudam a interpretar o movimento e aparecem com frequência no ENEM:</p>
+<ul>
+<li><strong>Gráfico s × t</strong>: uma reta inclinada. Reta crescente indica v &gt; 0 (progressivo); decrescente indica v &lt; 0 (retrógrado). A inclinação da reta é numericamente igual à velocidade.</li>
+<li><strong>Gráfico v × t</strong>: uma reta horizontal, paralela ao eixo do tempo.</li>
+<li><strong>Área sob o gráfico v × t</strong>: é numericamente igual ao deslocamento Δs no intervalo considerado.</li>
+</ul>
+<div class="alert alert-warning">A propriedade da área no gráfico v × t vale para qualquer movimento, não apenas para o MU. Guarde essa ideia para o MUV.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Encontro de móveis</h3>
+                <p class="text-break">Dois corpos se encontram quando ocupam a <strong>mesma posição no mesmo instante</strong>. Para descobrir quando e onde isso ocorre, escrevemos a função horária de cada um, usando o mesmo referencial, e igualamos:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">s<sub>A</sub> = s<sub>B</sub></div>
+<p class="text-break">Resolvendo a equação, obtemos o instante de encontro; substituindo-o em qualquer uma das funções, obtemos a posição do encontro. Um atalho útil é a <strong>velocidade relativa</strong>: se os corpos andam em sentidos opostos, as velocidades se somam; se andam no mesmo sentido, subtraem-se. O tempo de encontro é a distância inicial entre eles dividida pela velocidade relativa.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplo resolvido</h3>
+                <div class="alert alert-info"><strong>Exemplo:</strong> Dois carros, A e B, estão em uma estrada reta. A parte do km 0 com velocidade de 60 km/h e B parte do km 300 com velocidade de 90 km/h, em sentido contrário ao de A. Quando e onde eles se encontram?<br><strong>Resolução:</strong> Funções horárias: s<sub>A</sub> = 0 + 60t e s<sub>B</sub> = 300 − 90t. Igualando: 60t = 300 − 90t ⇒ 150t = 300 ⇒ t = 2 h. Posição: s<sub>A</sub> = 60 · 2 = 120 km. Eles se encontram após 2 h, no km 120.<br>Conferindo pela velocidade relativa: 300 km ÷ (60 + 90) km/h = 2 h.</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="cinematica-escalar.html" class="btn btn-outline-secondary">&larr; Cinemática escalar</a>
+                <a href="movimento-uniformemente-variado.html" class="btn btn-outline-secondary">Movimento uniformemente variado (MUV) &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

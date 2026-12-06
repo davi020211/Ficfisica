@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campo magnético e magnetismo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+           <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item active" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Eletromagnetismo</li>
+                    <li class="breadcrumb-item active">Campo magnético e magnetismo</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Campo magnético e magnetismo
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Ímãs e polos magnéticos</h3>
+                <p class="text-break">Os <strong>ímãs</strong> são materiais que atraem objetos de ferro, níquel e cobalto (materiais ferromagnéticos). Todo ímã possui dois polos: <strong>norte (N)</strong> e <strong>sul (S)</strong>. Polos de mesmo nome se repelem e polos de nomes diferentes se atraem.</p>
+<p class="text-break">Uma propriedade importante é a <strong>inseparabilidade dos polos</strong>: ao partir um ímã ao meio, obtêm-se dois novos ímãs, cada um com polo norte e polo sul. Não existe monopolo magnético isolado.</p>
+<p class="text-break">A própria Terra se comporta como um grande ímã. O polo norte da agulha de uma bússola aponta aproximadamente para o norte geográfico, que corresponde, portanto, a um <strong>polo sul magnético</strong>.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Campo magnético e linhas de indução</h3>
+                <p class="text-break">Ao redor de um ímã ou de uma corrente elétrica existe um <strong>campo magnético</strong>, representado pelo vetor <strong>B</strong> (vetor indução magnética). Sua unidade no SI é o <strong>tesla (T)</strong>.</p>
+<p class="text-break">O campo é representado por <strong>linhas de indução</strong>, que, por fora do ímã, saem do polo norte e chegam ao polo sul, formando linhas fechadas. O vetor B é tangente às linhas em cada ponto, e a concentração das linhas indica a intensidade do campo.</p>
+<p class="text-break">Entre os polos de um ímã em forma de U, as linhas são aproximadamente paralelas e igualmente espaçadas, constituindo um <strong>campo magnético uniforme</strong>.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Campo gerado por correntes elétricas</h3>
+                <p class="text-break">Em 1820, Oersted descobriu que uma corrente elétrica desvia a agulha de uma bússola: <strong>correntes elétricas geram campo magnético</strong>. O sentido do campo é dado pela <strong>regra da mão direita</strong>: o polegar indica a corrente e os dedos curvados indicam o sentido das linhas de campo.</p>
+<div class="table-responsive"><table class="table table-bordered table-sm"><thead class="table-light"><tr><th>Condutor</th><th>Intensidade do campo</th></tr></thead><tbody>
+<tr><td>Fio retilíneo longo (a uma distância d)</td><td>B = μ<sub>0</sub> · i / (2π · d)</td></tr>
+<tr><td>Centro de uma espira circular de raio R</td><td>B = μ<sub>0</sub> · i / (2R)</td></tr>
+<tr><td>Interior de um solenoide (N espiras, comprimento L)</td><td>B = μ<sub>0</sub> · N · i / L</td></tr>
+</tbody></table></div>
+<p class="text-break">Nessas fórmulas, μ<sub>0</sub> = 4π × 10<sup>−7</sup> T·m/A é a permeabilidade magnética do vácuo, i é a corrente (A) e as distâncias estão em metros.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Força magnética sobre cargas</h3>
+                <p class="text-break">Uma carga elétrica q que se move com velocidade v em um campo magnético B sofre uma <strong>força magnética</strong>, chamada força de Lorentz:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">F = |q| · v · B · sen θ</div>
+<ul>
+<li><strong>F</strong>: força magnética, em N;</li>
+<li><strong>q</strong>: carga, em C; <strong>v</strong>: velocidade, em m/s; <strong>B</strong>: campo, em T;</li>
+<li><strong>θ</strong>: ângulo entre os vetores velocidade e campo.</li>
+</ul>
+<p class="text-break">A força é perpendicular tanto a v quanto a B, e seu sentido é dado pela regra da mão esquerda (para carga positiva). Se a carga está parada ou se move paralelamente ao campo (θ = 0° ou 180°), a força é nula. Se v é perpendicular a B, a carga realiza <strong>movimento circular uniforme</strong>, de raio R = m · v / (|q| · B).</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Força magnética sobre fios</h3>
+                <p class="text-break">Um fio retilíneo de comprimento L, percorrido por corrente i e imerso em um campo magnético B, também sofre força magnética, pois a corrente é formada por cargas em movimento:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">F = B · i · L · sen θ</div>
+<p class="text-break">Aqui θ é o ângulo entre o fio (sentido da corrente) e o campo. Esse princípio é a base do funcionamento dos <strong>motores elétricos</strong> e dos alto-falantes. Dois fios paralelos percorridos por correntes de mesmo sentido se atraem; com sentidos opostos, se repelem.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplos resolvidos</h3>
+                <div class="alert alert-info"><strong>Exemplo 1:</strong> Um fio retilíneo longo é percorrido por corrente de 10 A. Qual é a intensidade do campo magnético a 10 cm do fio? (μ<sub>0</sub> = 4π × 10<sup>−7</sup> T·m/A)<br><strong>Resolução:</strong> B = μ<sub>0</sub> · i / (2π · d) = 4π × 10<sup>−7</sup> · 10 / (2π · 0,1) = 4 × 10<sup>−6</sup> / 0,2 = 2 × 10<sup>−5</sup> T.</div>
+<div class="alert alert-info"><strong>Exemplo 2:</strong> Uma partícula com carga q = 2 μC entra com velocidade de 3 × 10<sup>3</sup> m/s, perpendicularmente a um campo magnético uniforme de 0,5 T. Qual é a força magnética sobre ela?<br><strong>Resolução:</strong> F = |q| · v · B · sen 90° = 2 × 10<sup>−6</sup> · 3 × 10<sup>3</sup> · 0,5 · 1 = 3 × 10<sup>−3</sup> N.</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="potencia-e-energia-eletrica.html" class="btn btn-outline-secondary">&larr; Potência e energia elétrica</a>
+                <a href="inducao-eletromagnetica.html" class="btn btn-outline-secondary">Indução eletromagnética &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

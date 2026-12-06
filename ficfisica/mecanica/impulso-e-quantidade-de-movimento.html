@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impulso e quantidade de movimento</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Mecânica</li>
+                    <li class="breadcrumb-item active">Impulso e quantidade de movimento</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Impulso e quantidade de movimento
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Quantidade de movimento</h3>
+                <p class="text-break">A <strong>quantidade de movimento</strong> (ou momento linear) de um corpo é uma grandeza vetorial definida como o produto de sua massa pela sua velocidade. Ela tem a mesma direção e o mesmo sentido da velocidade.</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">Q = m · v</div>
+<ul>
+<li><strong>Q</strong>: quantidade de movimento, em kg·m/s;</li>
+<li><strong>m</strong>: massa, em kg;</li>
+<li><strong>v</strong>: velocidade, em m/s.</li>
+</ul>
+<p class="text-break">Um caminhão lento pode ter a mesma quantidade de movimento que um projétil muito rápido. Para a quantidade de movimento de um sistema, somam-se vetorialmente as quantidades de movimento de cada corpo.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Impulso e teorema do impulso</h3>
+                <p class="text-break">O <strong>impulso</strong> (I) de uma força constante mede o efeito dessa força ao longo de um intervalo de tempo. É uma grandeza vetorial com a direção e o sentido da força.</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">I = F · Δt</div>
+<p class="text-break">A unidade no SI é o N·s, equivalente a kg·m/s. Se a força variar, o impulso é numericamente igual à <strong>área sob o gráfico F × t</strong>.</p>
+<p class="text-break">O <strong>Teorema do Impulso</strong> afirma que o impulso da força resultante é igual à variação da quantidade de movimento:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">I<sub>R</sub> = ΔQ = Q<sub>final</sub> − Q<sub>inicial</sub></div>
+<p class="text-break">Assim, para uma mesma variação de Q, aumentar o tempo de contato diminui a força média. É o princípio dos <em>air bags</em>, dos capacetes e de flexionar as pernas ao saltar.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Conservação da quantidade de movimento</h3>
+                <p class="text-break">Em um <strong>sistema isolado</strong>, isto é, quando a resultante das forças externas é nula (ou desprezível diante das forças internas), a quantidade de movimento total se conserva.</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">Q<sub>antes</sub> = Q<sub>depois</sub></div>
+<p class="text-break">Esse princípio vale para colisões, explosões e disparos. Por exemplo, quando uma arma dispara, o projétil vai para a frente e a arma recua: como o sistema partiu do repouso (Q = 0), as quantidades de movimento finais são iguais em módulo e opostas em sentido. O mesmo raciocínio explica a propulsão de foguetes.</p>
+<div class="alert alert-warning"><strong>Atenção:</strong> por ser vetorial, adote um sentido positivo e use sinal negativo para velocidades no sentido oposto.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Colisões</h3>
+                <p class="text-break">Em toda colisão de um sistema isolado, a quantidade de movimento se conserva, mas a energia cinética pode ou não se conservar. O <strong>coeficiente de restituição</strong> (e) classifica as colisões:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">e = |velocidade relativa de afastamento| / |velocidade relativa de aproximação|</div>
+<div class="table-responsive"><table class="table table-bordered table-sm"><thead class="table-light"><tr><th>Tipo de colisão</th><th>Coeficiente e</th><th>Energia cinética</th></tr></thead><tbody>
+<tr><td>Perfeitamente elástica</td><td>e = 1</td><td>Conserva-se</td></tr>
+<tr><td>Parcialmente elástica</td><td>0 &lt; e &lt; 1</td><td>Parte é dissipada</td></tr>
+<tr><td>Perfeitamente inelástica</td><td>e = 0</td><td>Máxima perda; os corpos seguem juntos</td></tr>
+</tbody></table></div>
+<p class="text-break">Em uma colisão perfeitamente elástica e frontal entre corpos de massas iguais, eles <strong>trocam de velocidades</strong>, como se observa em bolas de bilhar.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplos resolvidos</h3>
+                <div class="alert alert-info"><strong>Exemplo 1:</strong> Uma bola de 0,4 kg atinge uma parede a 10 m/s e retorna, na mesma direção, a 8 m/s. O contato dura 0,02 s. Qual a força média exercida pela parede?<br><strong>Resolução:</strong> Adotando positivo o sentido inicial: Q<sub>i</sub> = 0,4 · 10 = 4 kg·m/s e Q<sub>f</sub> = 0,4 · (−8) = −3,2 kg·m/s. ΔQ = −3,2 − 4 = −7,2 kg·m/s. Logo |I| = 7,2 N·s e F = 7,2 / 0,02 = <strong>360 N</strong>, no sentido oposto ao movimento inicial.</div>
+<div class="alert alert-info"><strong>Exemplo 2:</strong> Um vagão de 2000 kg a 3 m/s colide com outro de 1000 kg, parado, e eles seguem acoplados. Qual a velocidade final e a energia cinética dissipada?<br><strong>Resolução:</strong> Q<sub>antes</sub> = 2000 · 3 = 6000 kg·m/s. Depois: 3000 · v = 6000 ⇒ <strong>v = 2 m/s</strong>. E<sub>c,antes</sub> = 2000 · 9 / 2 = 9000 J; E<sub>c,depois</sub> = 3000 · 4 / 2 = 6000 J. Energia dissipada: <strong>3000 J</strong> (colisão perfeitamente inelástica).</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="conservacao-da-energia-mecanica.html" class="btn btn-outline-secondary">&larr; Conservação da energia mecânica</a>
+                <a href="estatica-equilibrio-e-gravitacao.html" class="btn btn-outline-secondary">Estática, equilíbrio e gravitação universal &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperatura e escalas termométricas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item active" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Termodinâmica</li>
+                    <li class="breadcrumb-item active">Temperatura e escalas termométricas</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Temperatura e escalas termométricas
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">O que é temperatura</h3>
+                <p class="text-break"><strong>Temperatura</strong> é a grandeza física que mede o grau de agitação das partículas (átomos e moléculas) que formam um corpo. Quanto maior a energia cinética média dessas partículas, maior a temperatura do corpo.</p>
+<p class="text-break">É importante não confundir temperatura com calor: a temperatura é uma propriedade do corpo em determinado estado, enquanto o calor é a energia térmica <em>em trânsito</em> entre corpos com temperaturas diferentes. Para medir a temperatura usamos os <strong>termômetros</strong>, instrumentos baseados em alguma propriedade que varia com ela, como a dilatação do mercúrio ou do álcool dentro de um tubo de vidro.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Escalas Celsius, Fahrenheit e Kelvin</h3>
+                <p class="text-break">Uma escala termométrica é construída a partir de dois <strong>pontos fixos</strong>, normalmente o ponto de fusão do gelo e o ponto de ebulição da água, ambos sob pressão de 1 atm. As três escalas mais usadas são:</p>
+<div class="table-responsive"><table class="table table-bordered table-sm"><thead class="table-light"><tr><th>Escala</th><th>Fusão do gelo</th><th>Ebulição da água</th><th>Divisões</th></tr></thead><tbody>
+<tr><td>Celsius (°C)</td><td>0</td><td>100</td><td>100</td></tr>
+<tr><td>Fahrenheit (°F)</td><td>32</td><td>212</td><td>180</td></tr>
+<tr><td>Kelvin (K)</td><td>273</td><td>373</td><td>100</td></tr>
+</tbody></table></div>
+<p class="text-break">A escala <strong>Kelvin</strong> é a escala absoluta, adotada no Sistema Internacional. Seu zero (0 K ≈ −273 °C) é o <strong>zero absoluto</strong>, estado teórico de mínima agitação das partículas; por isso não existem temperaturas negativas em kelvin.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Conversão entre escalas</h3>
+                <p class="text-break">Como as escalas são lineares, podemos relacioná-las comparando a posição de uma mesma temperatura entre os pontos fixos de cada uma:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">T<sub>C</sub>/5 = (T<sub>F</sub> − 32)/9 = (T<sub>K</sub> − 273)/5</div>
+<p class="text-break">Para <strong>variações</strong> de temperatura, as relações ficam mais simples, pois os valores iniciais se cancelam:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">ΔT<sub>C</sub>/5 = ΔT<sub>F</sub>/9 = ΔT<sub>K</sub>/5</div>
+<div class="alert alert-warning">Uma variação de 1 °C é igual a uma variação de 1 K, mas corresponde a 1,8 °F. Não use o “−32” ao converter variações de temperatura.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplo resolvido</h3>
+                <div class="alert alert-info"><strong>Exemplo:</strong> Um termômetro indica 50 °C. Qual é essa temperatura nas escalas Fahrenheit e Kelvin? Se a temperatura subir 20 °C, qual será a variação correspondente em °F?<br><strong>Resolução:</strong> Usando T<sub>C</sub>/5 = (T<sub>F</sub> − 32)/9: 50/5 = (T<sub>F</sub> − 32)/9 → 10 · 9 = T<sub>F</sub> − 32 → T<sub>F</sub> = 122 °F.<br>Em kelvin: T<sub>K</sub> = T<sub>C</sub> + 273 = 50 + 273 = 323 K.<br>Para a variação: ΔT<sub>F</sub> = 1,8 · ΔT<sub>C</sub> = 1,8 · 20 = 36 °F.</div>
+<p class="text-break">Observe que a conversão de valores e a conversão de variações usam relações diferentes, um ponto muito cobrado em provas.</p>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <span></span>
+                <a href="dilatacao-termica.html" class="btn btn-outline-secondary">Dilatação térmica &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

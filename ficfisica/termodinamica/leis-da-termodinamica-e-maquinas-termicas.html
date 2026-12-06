@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leis da Termodinâmica e máquinas térmicas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+           <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item active" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Termodinâmica</li>
+                    <li class="breadcrumb-item active">Leis da Termodinâmica e máquinas térmicas</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Leis da Termodinâmica e máquinas térmicas
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Trabalho e energia interna de um gás</h3>
+                <p class="text-break">Quando um gás se expande, ele empurra a vizinhança e realiza <strong>trabalho</strong> (τ). Em uma transformação a pressão constante:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">τ = P · ΔV</div>
+<p class="text-break">Na expansão (ΔV &gt; 0) o trabalho é positivo, realizado <em>pelo</em> gás; na compressão (ΔV &lt; 0), é negativo, realizado <em>sobre</em> o gás. Em qualquer transformação, o trabalho é numericamente igual à <strong>área sob o gráfico P × V</strong>.</p>
+<p class="text-break">A <strong>energia interna</strong> (U) de um gás ideal monoatômico depende apenas da temperatura:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">U = (3/2) · n · R · T</div>
+<p class="text-break">Assim, se a temperatura aumenta, ΔU &gt; 0; se diminui, ΔU &lt; 0; e, em uma transformação isotérmica, ΔU = 0.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Primeira Lei da Termodinâmica</h3>
+                <p class="text-break">A <strong>Primeira Lei</strong> é o princípio da conservação da energia aplicado aos processos térmicos: o calor recebido por um gás é usado para realizar trabalho e/ou para variar sua energia interna.</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">Q = τ + ΔU</div>
+<ul><li><strong>Q &gt; 0</strong>: o gás recebe calor; <strong>Q &lt; 0</strong>: cede calor.</li><li><strong>τ &gt; 0</strong>: o gás realiza trabalho (expansão); <strong>τ &lt; 0</strong>: recebe trabalho (compressão).</li><li><strong>ΔU &gt; 0</strong>: a temperatura aumenta; <strong>ΔU &lt; 0</strong>: a temperatura diminui.</li></ul>
+<div class="alert alert-info"><strong>Exemplo:</strong> Um gás recebe 500 J de calor e se expande sob pressão constante de 2 × 10<sup>5</sup> Pa, com aumento de volume de 1 × 10<sup>−3</sup> m³. Qual a variação de sua energia interna?<br><strong>Resolução:</strong> τ = P · ΔV = 2 × 10<sup>5</sup> · 1 × 10<sup>−3</sup> = 200 J.<br>ΔU = Q − τ = 500 − 200 = <strong>300 J</strong> (a temperatura do gás aumentou).</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Primeira Lei nas transformações gasosas</h3>
+                <p class="text-break">Aplicando Q = τ + ΔU a cada tipo de transformação, obtemos conclusões muito cobradas no ENEM:</p>
+<div class="table-responsive"><table class="table table-bordered table-sm"><thead class="table-light"><tr><th>Transformação</th><th>Característica</th><th>Primeira Lei</th></tr></thead><tbody>
+<tr><td>Isotérmica</td><td>ΔU = 0</td><td>Q = τ</td></tr>
+<tr><td>Isocórica</td><td>τ = 0 (ΔV = 0)</td><td>Q = ΔU</td></tr>
+<tr><td>Isobárica</td><td>τ = P · ΔV</td><td>Q = P · ΔV + ΔU</td></tr>
+<tr><td>Adiabática</td><td>Q = 0</td><td>ΔU = −τ</td></tr>
+<tr><td>Cíclica</td><td>ΔU = 0 (volta ao estado inicial)</td><td>Q = τ (área do ciclo)</td></tr>
+</tbody></table></div>
+<p class="text-break">Na <strong>expansão adiabática</strong> o gás esfria (é o que se sente ao usar um spray); na <strong>compressão adiabática</strong> ele esquenta, como ocorre na bomba de encher pneus.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Segunda Lei e máquinas térmicas</h3>
+                <p class="text-break">A <strong>Segunda Lei da Termodinâmica</strong> estabelece que o calor flui espontaneamente apenas do corpo mais quente para o mais frio (enunciado de Clausius) e que é impossível uma máquina operando em ciclos converter integralmente calor em trabalho (enunciado de Kelvin-Planck). Ela também está associada ao aumento da <strong>entropia</strong>, a medida da desordem do sistema.</p>
+<p class="text-break">Uma <strong>máquina térmica</strong> retira calor Q<sub>1</sub> de uma fonte quente, transforma parte dele em trabalho τ e rejeita o restante, Q<sub>2</sub>, para uma fonte fria:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">τ = Q<sub>1</sub> − Q<sub>2</sub> &nbsp;&nbsp;&nbsp; η = τ / Q<sub>1</sub> = 1 − Q<sub>2</sub>/Q<sub>1</sub></div>
+<p class="text-break">O <strong>rendimento</strong> η é sempre menor que 1 (100%). Motores a combustão e usinas termelétricas são exemplos de máquinas térmicas.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Ciclo de Carnot e refrigeradores</h3>
+                <p class="text-break">O <strong>ciclo de Carnot</strong> é um ciclo teórico formado por duas transformações isotérmicas e duas adiabáticas alternadas. Ele fornece o <strong>máximo rendimento possível</strong> para uma máquina operando entre duas temperaturas:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">η<sub>Carnot</sub> = 1 − T<sub>2</sub>/T<sub>1</sub></div>
+<p class="text-break">Aqui T<sub>1</sub> e T<sub>2</sub> são as temperaturas absolutas (em kelvin) das fontes quente e fria. Nenhuma máquina real operando entre as mesmas fontes pode superar esse rendimento.</p>
+<p class="text-break">O <strong>refrigerador</strong> funciona como uma máquina térmica invertida: recebe trabalho do compressor para retirar calor Q<sub>2</sub> da fonte fria (interior) e rejeitar Q<sub>1</sub> = Q<sub>2</sub> + τ para o ambiente. Sua eficiência é medida pela razão Q<sub>2</sub>/τ.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplo resolvido</h3>
+                <div class="alert alert-info"><strong>Exemplo:</strong> Uma máquina térmica opera entre fontes a 600 K e 300 K. Em cada ciclo, ela recebe 1000 J da fonte quente e realiza 300 J de trabalho. a) Qual seu rendimento? b) Quanto calor é rejeitado por ciclo? c) Essa máquina é possível?<br><strong>Resolução:</strong><br>a) η = τ / Q<sub>1</sub> = 300 / 1000 = 0,30 = <strong>30%</strong>.<br>b) Q<sub>2</sub> = Q<sub>1</sub> − τ = 1000 − 300 = <strong>700 J</strong>.<br>c) η<sub>Carnot</sub> = 1 − 300/600 = 0,50 = 50%. Como 30% &lt; 50%, a máquina <strong>é possível</strong>.</div>
+<div class="alert alert-warning">Se o enunciado afirmar que uma máquina tem rendimento maior que o de Carnot entre as mesmas temperaturas, ela viola a Segunda Lei e não pode existir. Lembre-se de usar temperaturas em kelvin.</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="gases-e-transformacoes-gasosas.html" class="btn btn-outline-secondary">&larr; Gases e transformações gasosas</a>
+                <span></span>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

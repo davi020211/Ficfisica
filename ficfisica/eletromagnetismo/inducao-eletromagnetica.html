@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indução eletromagnética</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item active" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Eletromagnetismo</li>
+                    <li class="breadcrumb-item active">Indução eletromagnética</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Indução eletromagnética
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Introdução</h3>
+                <p class="text-break">Se correntes elétricas geram campos magnéticos, seria possível o inverso? Em 1831, Michael Faraday mostrou que sim: um <strong>campo magnético variável</strong> pode produzir corrente elétrica em um circuito fechado. Esse fenômeno é a <strong>indução eletromagnética</strong>.</p>
+<p class="text-break">A indução é a base da geração de praticamente toda a energia elétrica que usamos: usinas hidrelétricas, termelétricas, nucleares e eólicas utilizam geradores que transformam energia mecânica de rotação em energia elétrica por meio desse fenômeno.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Fluxo magnético</h3>
+                <p class="text-break">Para quantificar a indução, define-se o <strong>fluxo magnético</strong> Φ, que mede a "quantidade" de linhas de campo que atravessam uma superfície:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">Φ = B · A · cos θ</div>
+<ul>
+<li><strong>Φ</strong>: fluxo magnético, em weber (Wb), sendo 1 Wb = 1 T·m²;</li>
+<li><strong>B</strong>: intensidade do campo magnético, em tesla (T);</li>
+<li><strong>A</strong>: área da superfície (espira), em m²;</li>
+<li><strong>θ</strong>: ângulo entre o vetor B e a reta normal (perpendicular) à superfície.</li>
+</ul>
+<p class="text-break">O fluxo pode variar se mudar a intensidade do campo, a área da espira ou o ângulo entre eles (por exemplo, girando a espira).</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Leis de Faraday e de Lenz</h3>
+                <p class="text-break">A <strong>Lei de Faraday</strong> afirma que surge uma força eletromotriz (fem) induzida sempre que o fluxo magnético através de um circuito varia. Seu valor médio é:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">ε = − ΔΦ / Δt</div>
+<ul>
+<li><strong>ε</strong>: força eletromotriz induzida, em volt (V);</li>
+<li><strong>ΔΦ</strong>: variação do fluxo, em Wb; <strong>Δt</strong>: intervalo de tempo, em s.</li>
+</ul>
+<p class="text-break">O sinal negativo expressa a <strong>Lei de Lenz</strong>: a corrente induzida tem sentido tal que o campo magnético criado por ela se <strong>opõe à variação</strong> do fluxo que a originou. Isso é consequência da conservação da energia.</p>
+<p class="text-break">Para uma barra condutora de comprimento L movendo-se com velocidade v perpendicular a um campo B, a fem induzida é <strong>ε = B · L · v</strong>.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Transformadores</h3>
+                <p class="text-break">O <strong>transformador</strong> é um dispositivo que eleva ou reduz tensões alternadas. Ele é formado por duas bobinas (primária e secundária) enroladas em um núcleo de ferro. A corrente alternada no primário gera um fluxo variável, que induz tensão no secundário.</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">U<sub>p</sub> / U<sub>s</sub> = N<sub>p</sub> / N<sub>s</sub></div>
+<p class="text-break">Em um transformador ideal, a potência se conserva: U<sub>p</sub> · i<sub>p</sub> = U<sub>s</sub> · i<sub>s</sub>. Assim, quando a tensão aumenta, a corrente diminui na mesma proporção. Por isso a energia é transmitida em altas tensões: correntes menores reduzem as perdas por efeito Joule nas linhas.</p>
+<div class="alert alert-warning"><strong>Atenção:</strong> transformadores não funcionam com corrente contínua, pois ela não produz variação de fluxo.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplos resolvidos</h3>
+                <div class="alert alert-info"><strong>Exemplo 1:</strong> Uma espira de área 0,02 m² está perpendicular a um campo magnético que aumenta uniformemente de 0 a 0,5 T em 0,1 s. Qual é o módulo da fem média induzida?<br><strong>Resolução:</strong> Com θ = 0°, ΔΦ = ΔB · A = 0,5 · 0,02 = 0,01 Wb.<br>|ε| = ΔΦ / Δt = 0,01 / 0,1 = 0,1 V.</div>
+<div class="alert alert-info"><strong>Exemplo 2:</strong> Um transformador ideal tem 1000 espiras no primário e 50 no secundário. Se o primário é ligado a 220 V, qual é a tensão no secundário?<br><strong>Resolução:</strong> U<sub>s</sub> = U<sub>p</sub> · N<sub>s</sub> / N<sub>p</sub> = 220 · 50 / 1000 = 11 V. Trata-se de um transformador abaixador.</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="campo-magnetico-e-magnetismo.html" class="btn btn-outline-secondary">&larr; Campo magnético e magnetismo</a>
+                <span></span>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conservação da energia mecânica</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Mecânica</li>
+                    <li class="breadcrumb-item active">Conservação da energia mecânica</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Conservação da energia mecânica
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Energia mecânica e sua conservação</h3>
+                <p class="text-break">A <strong>energia mecânica</strong> de um corpo é a soma de suas energias cinética e potencial (gravitacional e/ou elástica).</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">E<sub>mec</sub> = E<sub>c</sub> + E<sub>p</sub></div>
+<p class="text-break">Em um <strong>sistema conservativo</strong>, isto é, quando apenas forças conservativas (peso e força elástica) realizam trabalho, a energia mecânica permanece constante. A energia apenas se transforma de uma forma em outra: o que se perde de potencial se ganha de cinética, e vice-versa.</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">E<sub>mec,A</sub> = E<sub>mec,B</sub> ⇒ E<sub>c,A</sub> + E<sub>p,A</sub> = E<sub>c,B</sub> + E<sub>p,B</sub></div>
+<p class="text-break">Forças que não realizam trabalho, como a normal em superfícies fixas, não alteram a energia mecânica.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Sistemas dissipativos</h3>
+                <p class="text-break">Na prática, forças como o <strong>atrito</strong> e a <strong>resistência do ar</strong> transformam parte da energia mecânica em outras formas, principalmente energia térmica e sonora. Esses sistemas são chamados de <strong>dissipativos</strong>, e neles a energia mecânica diminui.</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">E<sub>dissipada</sub> = E<sub>mec,inicial</sub> − E<sub>mec,final</sub></div>
+<p class="text-break">É importante destacar que a <strong>energia total</strong> do universo continua conservada (Princípio da Conservação da Energia). O que deixa de se conservar é apenas a parcela mecânica: a energia não desaparece, ela se transforma.</p>
+<div class="alert alert-warning"><strong>Observação:</strong> o trabalho do atrito é igual à variação da energia mecânica: τ<sub>at</sub> = ΔE<sub>mec</sub> (valor negativo).</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplos resolvidos</h3>
+                <div class="alert alert-info"><strong>Exemplo 1:</strong> Um carrinho de montanha-russa parte do repouso no ponto A, a 20 m de altura, e passa pelo ponto B, a 15 m de altura. Desprezando atritos e usando g = 10 m/s², qual a velocidade em B?<br><strong>Resolução:</strong> m · g · h<sub>A</sub> = m · v<sub>B</sub>²/2 + m · g · h<sub>B</sub>. A massa se cancela: 10 · 20 = v<sub>B</sub>²/2 + 10 · 15 ⇒ v<sub>B</sub>²/2 = 50 ⇒ v<sub>B</sub>² = 100 ⇒ <strong>v<sub>B</sub> = 10 m/s</strong>.</div>
+<div class="alert alert-info"><strong>Exemplo 2:</strong> Um corpo de 2 kg é solto de uma altura de 5 m e chega ao solo com velocidade de 8 m/s. Quanta energia foi dissipada pela resistência do ar? (g = 10 m/s²)<br><strong>Resolução:</strong> E<sub>mec,inicial</sub> = m · g · h = 2 · 10 · 5 = 100 J. E<sub>mec,final</sub> = m · v²/2 = 2 · 64 / 2 = 64 J. Energia dissipada = 100 − 64 = <strong>36 J</strong>.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Aplicações e dicas</h3>
+                <p class="text-break">A conservação da energia mecânica permite resolver muitos problemas sem conhecer os detalhes da trajetória, apenas comparando dois pontos. Para um corpo que cai em queda livre ou desliza sem atrito a partir do repouso, de uma altura h, a velocidade ao final do desnível é:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">v = √(2 · g · h)</div>
+<p class="text-break">Note que essa velocidade <strong>não depende da massa</strong> nem da forma da rampa.</p>
+<ul>
+<li><strong>Usinas hidrelétricas:</strong> a energia potencial da água represada vira energia cinética e, nas turbinas, energia elétrica.</li>
+<li><strong>Pêndulo:</strong> a energia alterna entre potencial (nos extremos) e cinética (no ponto mais baixo).</li>
+<li><strong>Salto com vara:</strong> a energia cinética da corrida vira elástica na vara e, depois, potencial gravitacional.</li>
+</ul>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="energia-cinetica-e-potencial.html" class="btn btn-outline-secondary">&larr; Energia cinética e potencial</a>
+                <a href="impulso-e-quantidade-de-movimento.html" class="btn btn-outline-secondary">Impulso e quantidade de movimento &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

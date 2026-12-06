@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resistência elétrica e Lei de Ohm</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item active" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Eletromagnetismo</li>
+                    <li class="breadcrumb-item active">Resistência elétrica e Lei de Ohm</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Resistência elétrica e Lei de Ohm
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Resistência elétrica</h3>
+                <p class="text-break">A <strong>resistência elétrica</strong> mede a oposição que um condutor oferece à passagem da corrente. Ela surge das colisões dos portadores de carga com os átomos do material, o que também transforma energia elétrica em calor (efeito Joule).</p>
+<p class="text-break">Os componentes construídos para ter uma resistência determinada são chamados de <strong>resistores</strong>. Eles estão presentes em chuveiros, ferros de passar, torradeiras e em praticamente todos os circuitos eletrônicos. A unidade de resistência no SI é o <strong>ohm (Ω)</strong>.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Primeira Lei de Ohm</h3>
+                <p class="text-break">Para muitos condutores, mantida a temperatura constante, a tensão aplicada é diretamente proporcional à corrente que os percorre. Esses condutores são chamados de <strong>ôhmicos</strong> e obedecem à Primeira Lei de Ohm:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">U = R · i</div>
+<ul>
+<li><strong>U</strong>: tensão (ddp) nos terminais do resistor, em volt (V);</li>
+<li><strong>R</strong>: resistência elétrica, em ohm (Ω), sendo 1 Ω = 1 V/A;</li>
+<li><strong>i</strong>: corrente elétrica, em ampère (A).</li>
+</ul>
+<p class="text-break">O gráfico U × i de um resistor ôhmico é uma <strong>reta que passa pela origem</strong>, e sua inclinação é a resistência. Componentes como diodos e lâmpadas incandescentes (cuja resistência varia com a temperatura) são <strong>não ôhmicos</strong>.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Segunda Lei de Ohm</h3>
+                <p class="text-break">A resistência de um fio depende do material, do comprimento e da área de sua seção transversal:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">R = ρ · L / A</div>
+<ul>
+<li><strong>ρ</strong>: resistividade do material, em ohm·metro (Ω·m);</li>
+<li><strong>L</strong>: comprimento do fio, em metro (m);</li>
+<li><strong>A</strong>: área da seção transversal, em metro quadrado (m²).</li>
+</ul>
+<p class="text-break">Fios mais <strong>longos</strong> têm maior resistência, e fios mais <strong>grossos</strong> têm menor resistência. Por isso aparelhos de alta potência, como chuveiros, exigem fiação mais grossa. A resistividade dos metais aumenta com a temperatura.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplos resolvidos</h3>
+                <div class="alert alert-info"><strong>Exemplo 1:</strong> Um resistor ôhmico de 4 Ω é ligado a uma bateria de 12 V. Qual é a corrente que o percorre?<br><strong>Resolução:</strong> i = U / R = 12 / 4 = 3 A.</div>
+<div class="alert alert-info"><strong>Exemplo 2:</strong> Um fio de cobre (ρ = 1,7 × 10<sup>−8</sup> Ω·m) tem 10 m de comprimento e seção de 1 mm². Qual é a sua resistência?<br><strong>Resolução:</strong> A = 1 mm² = 1 × 10<sup>−6</sup> m².<br>R = ρ · L / A = 1,7 × 10<sup>−8</sup> · 10 / 1 × 10<sup>−6</sup> = 1,7 × 10<sup>−1</sup> = 0,17 Ω.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Relações de proporcionalidade</h3>
+                <p class="text-break">Questões conceituais costumam pedir o efeito de mudanças nas dimensões do fio. Mantido o material:</p>
+<ul>
+<li>Dobrar o comprimento <strong>dobra</strong> a resistência.</li>
+<li>Dobrar a área da seção <strong>reduz à metade</strong> a resistência.</li>
+<li>Dobrar o diâmetro (ou raio) multiplica a área por 4 e, portanto, <strong>reduz a resistência a 1/4</strong>.</li>
+</ul>
+<div class="alert alert-warning"><strong>Atenção:</strong> a área de um fio circular é A = π · r<sup>2</sup>. Não confunda variação do diâmetro com variação da área.</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="corrente-eletrica.html" class="btn btn-outline-secondary">&larr; Corrente elétrica</a>
+                <a href="associacao-de-resistores.html" class="btn btn-outline-secondary">Associação de resistores &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

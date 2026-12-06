@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estática, equilíbrio e gravitação universal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Mecânica</li>
+                    <li class="breadcrumb-item active">Estática, equilíbrio e gravitação universal</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Estática, equilíbrio e gravitação universal
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Equilíbrio do ponto material</h3>
+                <p class="text-break">Um <strong>ponto material</strong> é um corpo cujas dimensões podem ser desprezadas. Ele está em equilíbrio quando a <strong>força resultante é nula</strong>, permanecendo em repouso (equilíbrio estático) ou em MRU (equilíbrio dinâmico).</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">F<sub>R</sub> = 0 ⇒ ΣF<sub>x</sub> = 0 e ΣF<sub>y</sub> = 0</div>
+<p class="text-break">Na prática, decompomos as forças em eixos perpendiculares e impomos que a soma em cada eixo seja zero.</p>
+<div class="alert alert-info"><strong>Exemplo:</strong> Um corpo de 10 kg está suspenso por dois fios iguais, cada um formando 30° com a horizontal. Qual a tração em cada fio? (g = 10 m/s²)<br><strong>Resolução:</strong> P = 100 N. As componentes horizontais se anulam por simetria. Na vertical: 2 · T · sen 30° = 100 ⇒ 2 · T · 0,5 = 100 ⇒ <strong>T = 100 N</strong>.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Momento de uma força (torque)</h3>
+                <p class="text-break">Quando o corpo tem dimensões relevantes (corpo extenso), as forças podem provocar <strong>rotação</strong>. A grandeza que mede essa tendência de girar é o <strong>momento</strong> ou <strong>torque</strong> (M) de uma força em relação a um ponto (polo).</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">M = F · d</div>
+<ul>
+<li><strong>M</strong>: momento da força, em N·m;</li>
+<li><strong>F</strong>: módulo da força, em N;</li>
+<li><strong>d</strong>: braço de alavanca, isto é, a distância perpendicular do polo à linha de ação da força, em m.</li>
+</ul>
+<p class="text-break">Por convenção, adota-se sinal positivo para um sentido de rotação (por exemplo, anti-horário) e negativo para o outro. Quanto maior o braço, maior o torque: por isso é mais fácil abrir uma porta empurrando longe das dobradiças e usar chaves de cabo longo.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Equilíbrio do corpo extenso</h3>
+                <p class="text-break">Para que um corpo extenso fique em equilíbrio, não basta que ele não se desloque: ele também não pode girar. Assim, duas condições devem ser satisfeitas simultaneamente:</p>
+<ol>
+<li><strong>Equilíbrio de translação:</strong> F<sub>R</sub> = 0;</li>
+<li><strong>Equilíbrio de rotação:</strong> a soma dos momentos em relação a qualquer ponto é nula (ΣM = 0).</li>
+</ol>
+<div class="alert alert-info"><strong>Exemplo:</strong> Em uma gangorra, uma criança de 30 kg senta a 2 m do apoio. A que distância do apoio, do outro lado, deve sentar uma criança de 40 kg para equilibrar? (g = 10 m/s², despreze o peso da tábua)<br><strong>Resolução:</strong> ΣM = 0 em relação ao apoio: 300 · 2 = 400 · d ⇒ d = 600 / 400 = <strong>1,5 m</strong>.</div>
+<div class="alert alert-warning"><strong>Dica:</strong> escolha como polo o ponto onde atua uma força desconhecida; assim, o momento dela é zero e a equação fica mais simples.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Leis de Kepler</h3>
+                <p class="text-break">Johannes Kepler, analisando os dados astronômicos de Tycho Brahe, formulou três leis que descrevem o movimento dos planetas em torno do Sol:</p>
+<ol>
+<li><strong>Lei das órbitas:</strong> os planetas descrevem órbitas elípticas, com o Sol ocupando um dos focos.</li>
+<li><strong>Lei das áreas:</strong> o segmento que une o Sol ao planeta varre áreas iguais em intervalos de tempo iguais. Consequência: o planeta é mais rápido no <strong>periélio</strong> (mais perto do Sol) e mais lento no <strong>afélio</strong> (mais longe).</li>
+<li><strong>Lei dos períodos:</strong> o quadrado do período de revolução é proporcional ao cubo do raio médio da órbita.</li>
+</ol>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">T² / R³ = constante</div>
+<div class="alert alert-info"><strong>Exemplo:</strong> Um planeta tem raio médio orbital 4 vezes maior que o da Terra. Qual seu período, em anos terrestres?<br><strong>Resolução:</strong> T²/(4R)³ = 1²/R³ ⇒ T² = 64 ⇒ <strong>T = 8 anos</strong>.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Lei da Gravitação Universal</h3>
+                <p class="text-break">Newton propôs que dois corpos quaisquer se atraem com uma força diretamente proporcional ao produto de suas massas e inversamente proporcional ao quadrado da distância entre seus centros.</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">F = G · M · m / d²</div>
+<ul>
+<li><strong>F</strong>: força gravitacional, em N;</li>
+<li><strong>G</strong>: constante da gravitação universal, G ≈ 6,67 × 10<sup>−11</sup> N·m²/kg²;</li>
+<li><strong>M</strong> e <strong>m</strong>: massas dos corpos, em kg;</li>
+<li><strong>d</strong>: distância entre os centros, em m.</li>
+</ul>
+<p class="text-break">Por causa do inverso do quadrado, se a distância dobra, a força fica <strong>4 vezes menor</strong>; se triplica, fica 9 vezes menor. As forças entre os dois corpos formam um par ação e reação.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Aceleração da gravidade e satélites</h3>
+                <p class="text-break">Igualando o peso de um corpo à força gravitacional, obtemos a aceleração da gravidade a uma distância d do centro de um planeta de massa M:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">g = G · M / d²</div>
+<p class="text-break">Na superfície, d é o raio do planeta. A gravidade diminui com a altitude e não depende da massa do corpo atraído.</p>
+<p class="text-break">Para um satélite em órbita circular, a força gravitacional atua como força centrípeta. Disso resulta a velocidade orbital, que também não depende da massa do satélite:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">v = √(G · M / r)</div>
+<div class="alert alert-warning"><strong>Curiosidade:</strong> astronautas em órbita flutuam não por ausência de gravidade, mas porque eles e a estação estão em queda livre contínua ao redor da Terra.</div>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="impulso-e-quantidade-de-movimento.html" class="btn btn-outline-secondary">&larr; Impulso e quantidade de movimento</a>
+                <span></span>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

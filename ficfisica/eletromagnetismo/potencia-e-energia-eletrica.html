@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Potência e energia elétrica</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+           <a class="navbar-brand d-flex align-items-center gap-0" href="../../index.html">
+                <img src="/img/F_logo.png" width="35" height="45" alt="Logo">
+                <span class="mt-1">icfisica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Matérias
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../mecanica/grandezas-fisicas-e-unidades-de-medida.html">Mecânica</a></li>
+                            <li><a class="dropdown-item" href="../termodinamica/temperatura-e-escalas-termometricas.html">Termodinâmica</a></li>
+                            <li><a class="dropdown-item active" href="../eletromagnetismo/carga-eletrica.html">Eletromagnetismo</a></li>
+                            <li><a class="dropdown-item" href="../optica/natureza-e-propagacao-da-luz.html">Óptica</a></li>
+                            <li><a class="dropdown-item" href="../ondulatoria/conceito-e-classificacao-das-ondas.html">Ondulatória</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="px-3 px-md-5">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/index.html">Início</a></li>
+                    <li class="breadcrumb-item">Eletromagnetismo</li>
+                    <li class="breadcrumb-item active">Potência e energia elétrica</li>
+                </ol>
+            </nav>
+
+            <h2 class="bg-secondary-subtle text-dark p-3 rounded">
+                Potência e energia elétrica
+            </h2>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Potência elétrica</h3>
+                <p class="text-break">A <strong>potência elétrica</strong> indica a rapidez com que um aparelho transforma energia elétrica em outras formas de energia (térmica, luminosa, mecânica etc.). Ela é dada pelo produto da tensão pela corrente:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">P = U · i</div>
+<ul>
+<li><strong>P</strong>: potência, em watt (W), sendo 1 W = 1 J/s;</li>
+<li><strong>U</strong>: tensão, em volt (V);</li>
+<li><strong>i</strong>: corrente, em ampère (A).</li>
+</ul>
+<p class="text-break">Os aparelhos trazem a <strong>potência nominal</strong> e a tensão de funcionamento indicadas na etiqueta, por exemplo "5500 W – 220 V".</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Potência dissipada em resistores</h3>
+                <p class="text-break">Em um resistor, toda a energia elétrica é convertida em calor (<strong>efeito Joule</strong>). Combinando P = U · i com U = R · i, obtemos outras formas da potência:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">P = R · i<sup>2</sup> = U<sup>2</sup> / R</div>
+<p class="text-break">A forma U<sup>2</sup> / R é útil quando a tensão é fixa, como na rede elétrica. Ela mostra que, com tensão constante, <strong>menor resistência implica maior potência</strong>. É por isso que, no chuveiro, a posição "inverno" corresponde à menor resistência.</p>
+<div class="alert alert-warning"><strong>Atenção:</strong> um aparelho de 220 V ligado em 110 V (metade da tensão) dissipa apenas 1/4 da potência nominal, pois P é proporcional a U<sup>2</sup> (mantida a resistência).</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Energia elétrica e consumo</h3>
+                <p class="text-break">A energia elétrica consumida por um aparelho depende da potência e do tempo de funcionamento:</p>
+<div class="bg-light border rounded p-3 my-3 text-center fs-5">E = P · Δt</div>
+<ul>
+<li>No SI: E em joule (J), P em watt (W) e Δt em segundo (s).</li>
+<li>Nas contas de luz: E em <strong>quilowatt-hora (kWh)</strong>, P em kW e Δt em horas.</li>
+</ul>
+<p class="text-break">A relação entre as unidades é 1 kWh = 1000 W · 3600 s = 3,6 × 10<sup>6</sup> J. O valor da conta é obtido multiplicando o consumo em kWh pela tarifa cobrada pela distribuidora.</p>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Exemplo resolvido</h3>
+                <div class="alert alert-info"><strong>Exemplo:</strong> Um chuveiro de 5500 W – 220 V é usado 20 minutos por dia, durante 30 dias. Sendo a tarifa R$ 0,80 por kWh, determine: (a) a corrente no chuveiro; (b) a energia consumida no mês; (c) o custo mensal.<br><strong>Resolução:</strong> (a) i = P / U = 5500 / 220 = 25 A.<br>(b) Tempo total: 20 min · 30 = 600 min = 10 h. E = P · Δt = 5,5 kW · 10 h = 55 kWh.<br>(c) Custo = 55 · 0,80 = R$ 44,00.</div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="h4 border-bottom pb-2">Uso consciente e segurança</h3>
+                <p class="text-break">Aparelhos que transformam energia elétrica em calor, como chuveiros, aquecedores e ferros de passar, costumam ter as maiores potências e pesam mais na conta. Reduzir o tempo de uso e preferir equipamentos eficientes (como lâmpadas LED e aparelhos com selo Procel A) diminui o consumo.</p>
+<p class="text-break">Correntes altas exigem fios de seção adequada e disjuntores corretamente dimensionados. Um fio fino percorrido por corrente elevada aquece demais e pode causar incêndio. O disjuntor desarma o circuito quando a corrente ultrapassa o valor seguro.</p>
+            </section>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2 mt-5">
+                <a href="associacao-de-resistores.html" class="btn btn-outline-secondary">&larr; Associação de resistores</a>
+                <a href="campo-magnetico-e-magnetismo.html" class="btn btn-outline-secondary">Campo magnético e magnetismo &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
